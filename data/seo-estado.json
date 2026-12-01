@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 602,
+ "ativos": 601,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -98,9 +98,9 @@
    "d": "2026-11-12"
   },
   "/categoria/moldura/": {
-   "h": "681beebbc5d1",
-   "c": "5f4c8eda0189",
-   "d": "2026-11-26"
+   "h": "10abab8f14c6",
+   "c": "2375009c9e6a",
+   "d": "2026-12-01"
   },
   "/categoria/moldura/chevrolet/": {
    "h": "0406e6a70810",
@@ -123,9 +123,9 @@
    "d": "2026-11-23"
   },
   "/categoria/moldura/toyota/": {
-   "h": "8929b73d16fc",
-   "c": "4ac2c173064a",
-   "d": "2026-11-23"
+   "h": "65c0085c7f8b",
+   "c": "c5432ba272c9",
+   "d": "2026-12-01"
   },
   "/categoria/moldura/volkswagen/": {
    "h": "ddab5d23121b",
@@ -208,9 +208,9 @@
    "d": "2026-11-30"
   },
   "/marca/fiamon/": {
-   "h": "7aea732792b2",
-   "c": "3541b8433bc9",
-   "d": "2026-11-18"
+   "h": "dedbd8267a2a",
+   "c": "4ae9fbc39b48",
+   "d": "2026-12-01"
   },
   "/marca/first-option/": {
    "h": "875826a2fe56",
@@ -308,9 +308,9 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "445cf3cb2b5e",
-   "c": "af757f3e6bb8",
-   "d": "2026-11-30"
+   "h": "efd7791a384e",
+   "c": "0d9804f03a3f",
+   "d": "2026-12-01"
   },
   "/privacidade/": {
    "h": "a0a809fd1a4d",
@@ -1448,7 +1448,7 @@
    "d": "2026-10-07"
   },
   "/produto/i-panel-de-09-polegadas-fiat-uno-2015-21-preto-fosco--ip09-0175-v1/": {
-   "h": "eb963833ede9",
+   "h": "7d12e4f405be",
    "c": "20edecc0cedb",
    "d": "2026-10-03"
   },
@@ -2253,7 +2253,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-2-din-chines-e-japones-volkswagen-up-17-21-black--4019md/": {
-   "h": "98456196f4c9",
+   "h": "2415aa1c611a",
    "c": "ed4e4edf3654",
    "d": "2026-10-05"
   },
@@ -2322,11 +2322,6 @@
    "c": "ac69c6849714",
    "d": "2026-10-03"
   },
-  "/produto/moldura-2-din-toyota-corolla-14-16-black-piano-uv-protection--3196/": {
-   "h": "32f12ef9ae18",
-   "c": "6ac4e25ec7f5",
-   "d": "2026-10-05"
-  },
   "/produto/moldura-2-din-toyota-corolla-17-19-black-piano-uv-protection--4007/": {
    "h": "1ba25e7cd6e0",
    "c": "f3e47e9d5755",
@@ -2348,7 +2343,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-chines-vw-new-beetle-2006-2010-preta--5899/": {
-   "h": "003da287eaa0",
+   "h": "85cc639b3446",
    "c": "2d5ee686e861",
    "d": "2026-10-05"
   },
@@ -2433,7 +2428,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-honda-hrv-2015-21-black--md09-0020-v1/": {
-   "h": "ccbfe5aa4861",
+   "h": "402ecedf4640",
    "c": "709c548d37a9",
    "d": "2026-10-03"
   },
@@ -3336,6 +3331,7 @@
  "ausentes": {
   "46": "2026-11-26",
   "208": "2026-11-10",
+  "3196": "2026-12-01",
   "4051": "2026-10-20",
   "4116": "2026-11-18",
   "4199": "2026-10-16",
