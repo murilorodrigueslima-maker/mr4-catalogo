@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 609,
+ "ativos": 608,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -33,8 +33,8 @@
    "d": "2026-10-06"
   },
   "/categoria/caixa-de-som/": {
-   "h": "ebc10f5555cc",
-   "c": "890f58c52d8d",
+   "h": "66135e7b73e2",
+   "c": "e665936e7821",
    "d": "2026-12-01"
   },
   "/categoria/camera/": {
@@ -78,8 +78,8 @@
    "d": "2026-12-01"
   },
   "/categoria/lampada-de-led/": {
-   "h": "59c3da3d5b10",
-   "c": "8de9aade6b92",
+   "h": "a81ac0daae2b",
+   "c": "c3bcb6fb0f5b",
    "d": "2026-12-01"
   },
   "/categoria/lampadas-halogenas/": {
@@ -203,8 +203,8 @@
    "d": "2026-10-29"
   },
   "/marca/exclusive/": {
-   "h": "f1413c83cb9d",
-   "c": "0c6b3668b600",
+   "h": "70aa3bab98eb",
+   "c": "51c0e700b05d",
    "d": "2026-12-01"
   },
   "/marca/fiamon/": {
@@ -248,8 +248,8 @@
    "d": "2026-10-06"
   },
   "/marca/kobo/": {
-   "h": "e17efbec88f7",
-   "c": "265869a8102a",
+   "h": "227d64b7ee8a",
+   "c": "58d44c7f434a",
    "d": "2026-12-01"
   },
   "/marca/kx3/": {
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "a09435ad2b04",
-   "c": "6953260f0423",
+   "h": "784446b8e328",
+   "c": "a906d5eec17f",
    "d": "2026-12-01"
   },
   "/privacidade/": {
@@ -667,23 +667,18 @@
    "c": "0ad571e78ab0",
    "d": "2026-10-03"
   },
-  "/produto/caixa-amp-trio-bt500-trio-12-pol-12-110-220v-500w-exclusive--30140/": {
-   "h": "27ec8bfe58c7",
-   "c": "ce82b3ae71e6",
-   "d": "2026-12-01"
-  },
   "/produto/caixa-amplificada-exclusive-xc-200-trapezio-8-universal-200w--16300/": {
-   "h": "86ae30551882",
+   "h": "802d5dd8624c",
    "c": "c9a66e75ab4e",
    "d": "2026-10-03"
   },
   "/produto/caixa-de-som-amplificada-exclusive-subwoofer-xc300-slim-300w--15210/": {
-   "h": "131c85a22468",
+   "h": "6b1281f0cfb6",
    "c": "bfa9bfbcedde",
    "d": "2026-10-03"
   },
   "/produto/caixa-de-som-subwoofer-8-exclusive-xc200-slim-200w--16200/": {
-   "h": "ff0ea2ff7ae5",
+   "h": "923701b770e4",
    "c": "07a9677d51ed",
    "d": "2026-10-03"
   },
@@ -1433,7 +1428,7 @@
    "d": "2026-10-03"
   },
   "/produto/h4-led-fenix-11-000-lumens--fenixh4/": {
-   "h": "439bd0262edf",
+   "h": "1efcbdb57288",
    "c": "2f9b3cb56e80",
    "d": "2026-10-03"
   },
@@ -1718,7 +1713,7 @@
    "d": "2026-10-03"
   },
   "/produto/kit-led-full-mini-r8-chip-csp-2-lamp-12v-30000lm-6500k-h4-2--sc-r8mini-h4-sc/": {
-   "h": "ff936d678527",
+   "h": "7bebcd2ab2c3",
    "c": "d51706046319",
    "d": "2026-10-03"
   },
@@ -2108,7 +2103,7 @@
    "d": "2026-10-29"
   },
   "/produto/led-laser-h4-de-alta-potencia-com-projetor-60w-6500k-12v-24v--1026h4/": {
-   "h": "93a38358ec3d",
+   "h": "86553b627708",
    "c": "08d3ecb40bea",
    "d": "2026-10-03"
   },
@@ -2128,27 +2123,27 @@
    "d": "2026-10-03"
   },
   "/produto/luminaria-72-led-12w-bivolt-asx5030--2285-3/": {
-   "h": "f3e153f135bd",
+   "h": "551c7d01f963",
    "c": "2cf4d590df4b",
    "d": "2026-10-09"
   },
   "/produto/m7-9005-m7-9005-kit-led-super-canbus-12v-45w-chip-csp--001058/": {
-   "h": "17ca87060ed2",
+   "h": "dcadf398cd84",
    "c": "e288652e5645",
    "d": "2026-10-03"
   },
   "/produto/m7-9006-m7-9006-kit-led-super-canbus-12v-45w-chip-csp--001057/": {
-   "h": "f51aa08763c0",
+   "h": "f22ab9093fb0",
    "c": "0fb41f216da5",
    "d": "2026-10-03"
   },
   "/produto/m7-h1-m7-h1-kit-led-super-canbus-12v-45w-chip-csp--001054/": {
-   "h": "674d629e067b",
+   "h": "f2da0293ceea",
    "c": "231e848004f4",
    "d": "2026-10-03"
   },
   "/produto/m7-h16-m7-h16-kit-led-super-canbus-12v-45w-chip-csp--001059/": {
-   "h": "a9e8859aa929",
+   "h": "f0f2226d0956",
    "c": "dfd6876f782d",
    "d": "2026-10-03"
   },
@@ -2673,17 +2668,17 @@
    "d": "2026-10-03"
   },
   "/produto/p17-super-brigh-h1--p17h1/": {
-   "h": "405729bcf34d",
+   "h": "80f7fa467edf",
    "c": "434bc3675ccf",
    "d": "2026-11-03"
   },
   "/produto/p17-super-brigh-h7--p17h7/": {
-   "h": "4c2d8348f921",
+   "h": "b01c982cf3b7",
    "c": "404f859f8c2f",
    "d": "2026-11-03"
   },
   "/produto/p17-super-bright-h4--p17h4/": {
-   "h": "dd7e7783490a",
+   "h": "d4a52deb1b19",
    "c": "aaa3772643ce",
    "d": "2026-11-03"
   },
@@ -3377,6 +3372,7 @@
   "4199": "2026-10-16",
   "5676": "2026-11-14",
   "15200": "2026-10-15",
+  "30140": "2026-12-01",
   "1502032": "2026-10-24",
   "1502033": "2026-10-05",
   "1511003": "2026-11-18",
