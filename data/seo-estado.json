@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 608,
+ "ativos": 607,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -78,8 +78,8 @@
    "d": "2026-12-01"
   },
   "/categoria/lampada-de-led/": {
-   "h": "a81ac0daae2b",
-   "c": "c3bcb6fb0f5b",
+   "h": "31d1ed10e7f4",
+   "c": "568ef7d47231",
    "d": "2026-12-01"
   },
   "/categoria/lampadas-halogenas/": {
@@ -248,8 +248,8 @@
    "d": "2026-10-06"
   },
   "/marca/kobo/": {
-   "h": "227d64b7ee8a",
-   "c": "58d44c7f434a",
+   "h": "e17efbec88f7",
+   "c": "265869a8102a",
    "d": "2026-12-01"
   },
   "/marca/kx3/": {
@@ -1428,7 +1428,7 @@
    "d": "2026-10-03"
   },
   "/produto/h4-led-fenix-11-000-lumens--fenixh4/": {
-   "h": "1efcbdb57288",
+   "h": "439bd0262edf",
    "c": "2f9b3cb56e80",
    "d": "2026-10-03"
   },
@@ -1618,7 +1618,7 @@
    "d": "2026-10-03"
   },
   "/produto/k2-led-hb3-hb4-40-000-lumens--k2hb3-hb4/": {
-   "h": "0919ffbbf05f",
+   "h": "b3a1beeb7a9d",
    "c": "c2888995fb3d",
    "d": "2026-10-03"
   },
@@ -1633,7 +1633,7 @@
    "d": "2026-10-03"
   },
   "/produto/kb3-h4-12v-40-000lumens--000633/": {
-   "h": "4b9567371ad9",
+   "h": "bf3af202c177",
    "c": "c7a408c615b5",
    "d": "2026-10-03"
   },
@@ -1713,7 +1713,7 @@
    "d": "2026-10-03"
   },
   "/produto/kit-led-full-mini-r8-chip-csp-2-lamp-12v-30000lm-6500k-h4-2--sc-r8mini-h4-sc/": {
-   "h": "7bebcd2ab2c3",
+   "h": "ff936d678527",
    "c": "d51706046319",
    "d": "2026-10-03"
   },
@@ -1993,9 +1993,9 @@
    "d": "2026-10-03"
   },
   "/produto/lampada-super-branca-8500k-hb4-12v-50w-pacote-c-10-uns--1011hb4/": {
-   "h": "71d94d98ff89",
-   "c": "9afdef700bb1",
-   "d": "2026-10-12"
+   "h": "73c14b2aee3e",
+   "c": "d429cda404f9",
+   "d": "2026-12-01"
   },
   "/produto/lampada-t10-clear-esmagada-w5w-12v-asx2510--2346-5/": {
    "h": "2208824f387d",
@@ -2103,7 +2103,7 @@
    "d": "2026-10-29"
   },
   "/produto/led-laser-h4-de-alta-potencia-com-projetor-60w-6500k-12v-24v--1026h4/": {
-   "h": "86553b627708",
+   "h": "93a38358ec3d",
    "c": "08d3ecb40bea",
    "d": "2026-10-03"
   },
@@ -2123,27 +2123,27 @@
    "d": "2026-10-03"
   },
   "/produto/luminaria-72-led-12w-bivolt-asx5030--2285-3/": {
-   "h": "551c7d01f963",
+   "h": "f3e153f135bd",
    "c": "2cf4d590df4b",
    "d": "2026-10-09"
   },
   "/produto/m7-9005-m7-9005-kit-led-super-canbus-12v-45w-chip-csp--001058/": {
-   "h": "dcadf398cd84",
+   "h": "17ca87060ed2",
    "c": "e288652e5645",
    "d": "2026-10-03"
   },
   "/produto/m7-9006-m7-9006-kit-led-super-canbus-12v-45w-chip-csp--001057/": {
-   "h": "f22ab9093fb0",
+   "h": "f51aa08763c0",
    "c": "0fb41f216da5",
    "d": "2026-10-03"
   },
   "/produto/m7-h1-m7-h1-kit-led-super-canbus-12v-45w-chip-csp--001054/": {
-   "h": "f2da0293ceea",
+   "h": "674d629e067b",
    "c": "231e848004f4",
    "d": "2026-10-03"
   },
   "/produto/m7-h16-m7-h16-kit-led-super-canbus-12v-45w-chip-csp--001059/": {
-   "h": "f0f2226d0956",
+   "h": "a9e8859aa929",
    "c": "dfd6876f782d",
    "d": "2026-10-03"
   },
@@ -2157,18 +2157,13 @@
    "c": "54608fe1f95f",
    "d": "2026-10-03"
   },
-  "/produto/m7-h4-m7-h4-kit-led-super-canbus-12v-45w-chip-csp--001051/": {
-   "h": "30a40206a481",
-   "c": "f5a756c53df5",
-   "d": "2026-11-30"
-  },
   "/produto/m7-h7-m7-h7-kit-led-super-canbus-12v-45w-chip-csp--001052/": {
-   "h": "8c6620bc74e2",
+   "h": "8c4e443496e0",
    "c": "864c818d7175",
    "d": "2026-10-03"
   },
   "/produto/m8-pro-max-h11-kit-led-12-24v--m8-pro-max-h11/": {
-   "h": "4d3d2524cb28",
+   "h": "191d43f6c68f",
    "c": "7c0e3bbbacb3",
    "d": "2026-11-05"
   },
@@ -2668,17 +2663,17 @@
    "d": "2026-10-03"
   },
   "/produto/p17-super-brigh-h1--p17h1/": {
-   "h": "80f7fa467edf",
+   "h": "405729bcf34d",
    "c": "434bc3675ccf",
    "d": "2026-11-03"
   },
   "/produto/p17-super-brigh-h7--p17h7/": {
-   "h": "b01c982cf3b7",
+   "h": "4c2d8348f921",
    "c": "404f859f8c2f",
    "d": "2026-11-03"
   },
   "/produto/p17-super-bright-h4--p17h4/": {
-   "h": "d4a52deb1b19",
+   "h": "dd7e7783490a",
    "c": "aaa3772643ce",
    "d": "2026-11-03"
   },
@@ -3377,6 +3372,7 @@
   "1502033": "2026-10-05",
   "1511003": "2026-11-18",
   "30808030": "2026-11-28",
+  "001051": "2026-12-01",
   "001053": "2026-10-29",
   "202-p": "2026-11-18",
   "2083961711008": "2026-11-24",
