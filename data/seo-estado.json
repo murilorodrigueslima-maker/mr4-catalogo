@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 606,
+ "ativos": 607,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -13,9 +13,9 @@
    "d": "2026-11-12"
   },
   "/categoria/alto-falantes/": {
-   "h": "f81359a23fa9",
-   "c": "8fe9a432d4bc",
-   "d": "2026-10-29"
+   "h": "15069f14eb91",
+   "c": "ae9480eddc5f",
+   "d": "2026-12-02"
   },
   "/categoria/antenas/": {
    "h": "d47600a246ee",
@@ -368,7 +368,7 @@
    "d": "2026-10-06"
   },
   "/produto/6-bbr-montadora-55-w-rms-4-ohms-carcaca-plastica--1-17-145/": {
-   "h": "cfd2b2a0e389",
+   "h": "425209611d54",
    "c": "1748cc59ed7e",
    "d": "2026-10-03"
   },
@@ -2783,7 +2783,7 @@
    "d": "2026-10-03"
   },
   "/produto/pentaxial-6x9-bicho-papao-175w--1-23-075/": {
-   "h": "8ebb8b53b7b2",
+   "h": "2bb3107a4d8f",
    "c": "e76a870fce36",
    "d": "2026-10-03"
   },
@@ -2843,7 +2843,7 @@
    "d": "2026-10-03"
   },
   "/produto/quadriaxial-6x9-tkl-200w-rms-4-ohms--1-37-002/": {
-   "h": "61d31cfa5f2f",
+   "h": "5c8f110c5a02",
    "c": "e8ccab830ee7",
    "d": "2026-10-03"
   },
@@ -3283,7 +3283,7 @@
    "d": "2026-10-03"
   },
   "/produto/triaxial-5--af10000191/": {
-   "h": "5491bb55df57",
+   "h": "7160294176be",
    "c": "86a57c8334ac",
    "d": "2026-10-03"
   },
@@ -3291,6 +3291,11 @@
    "h": "95018dcebd89",
    "c": "7ec777a279bc",
    "d": "2026-10-03"
+  },
+  "/produto/triaxial-6-4-ohms-120-wrms-par--af10000249/": {
+   "h": "c2ccee473e21",
+   "c": "4dae12cf5371",
+   "d": "2026-12-02"
   },
   "/produto/triaxial-6-bomber-beat-80-watts-rms-4-ohms--1-16-323/": {
    "h": "9955deeb8021",
