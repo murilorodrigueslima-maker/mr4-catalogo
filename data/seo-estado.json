@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 607,
+ "ativos": 606,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -8,9 +8,9 @@
    "d": "2026-10-05"
   },
   "/categoria/alarme/": {
-   "h": "39d7e98eefae",
-   "c": "e5a1ab0f5342",
-   "d": "2026-11-12"
+   "h": "428aae4250c4",
+   "c": "c0362b803cbd",
+   "d": "2026-12-03"
   },
   "/categoria/alto-falantes/": {
    "h": "15069f14eb91",
@@ -223,9 +223,9 @@
    "d": "2026-11-18"
   },
   "/marca/fks/": {
-   "h": "726c36725f1b",
-   "c": "c57ffd7f2744",
-   "d": "2026-11-28"
+   "h": "fded21f9082f",
+   "c": "ea9dfc9d1bc4",
+   "d": "2026-12-03"
   },
   "/marca/hurricane/": {
    "h": "0f5f7c7b3ce5",
@@ -308,9 +308,9 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "bc86de4f7587",
-   "c": "7ccf11b7e93b",
-   "d": "2026-12-01"
+   "h": "9299088d069d",
+   "c": "89c2c2bfdbd6",
+   "d": "2026-12-03"
   },
   "/privacidade/": {
    "h": "a0a809fd1a4d",
@@ -413,7 +413,7 @@
    "d": "2026-10-03"
   },
   "/produto/alarme-automotivo-fiat-fks-fki505-palio-siena-fiorino-strada--30800284/": {
-   "h": "798939e8d4f5",
+   "h": "4f8812d3bcae",
    "c": "2fb1f201fe02",
    "d": "2026-10-03"
   },
@@ -427,13 +427,8 @@
    "c": "aa4e18b9831a",
    "d": "2026-10-03"
   },
-  "/produto/alarme-automotivo-seguranca-veicular-carro-universal-hyundai--30800446/": {
-   "h": "0fcf794f15a2",
-   "c": "21dcdc3181a8",
-   "d": "2026-11-12"
-  },
   "/produto/alarme-automotivo-universal-com-2x-controle-cr941-cr962-fks--30800383/": {
-   "h": "12262cf9240d",
+   "h": "2a61418386b8",
    "c": "f0467f412432",
    "d": "2026-10-03"
   },
@@ -443,7 +438,7 @@
    "d": "2026-11-12"
   },
   "/produto/alarme-fks-fiat-sobe-vidros-com-sirene-e-auto-lock--30800447/": {
-   "h": "454a45269838",
+   "h": "e37c2c263e23",
    "c": "e2346b0be571",
    "d": "2026-11-12"
   },
@@ -1643,7 +1638,7 @@
    "d": "2026-10-30"
   },
   "/produto/kit-alarme-de-carro-automotivo-chevrolet-bloqueador-sirene--30800450/": {
-   "h": "85ae1e1039a3",
+   "h": "6fddf8279b86",
    "c": "283fba929ec0",
    "d": "2026-10-03"
   },
@@ -3371,6 +3366,7 @@
   "1502032": "2026-10-24",
   "1502033": "2026-10-05",
   "1511003": "2026-11-18",
+  "30800446": "2026-12-03",
   "30808030": "2026-11-28",
   "001051": "2026-12-01",
   "001053": "2026-10-29",
