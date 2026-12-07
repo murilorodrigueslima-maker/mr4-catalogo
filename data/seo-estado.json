@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 603,
+ "ativos": 604,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -48,9 +48,9 @@
    "d": "2026-11-28"
   },
   "/categoria/chicotes/": {
-   "h": "be295f6d608f",
-   "c": "bb3a9741117f",
-   "d": "2026-12-04"
+   "h": "a540bcf7df79",
+   "c": "3f6838b5f5ed",
+   "d": "2026-12-07"
   },
   "/categoria/diversos/": {
    "h": "6599c72be697",
@@ -218,9 +218,9 @@
    "d": "2026-10-03"
   },
   "/marca/fitto-joker/": {
-   "h": "df74a4d76e0c",
-   "c": "cd9ffa660567",
-   "d": "2026-11-18"
+   "h": "42568df0443c",
+   "c": "3353fc54c801",
+   "d": "2026-12-07"
   },
   "/marca/fks/": {
    "h": "fded21f9082f",
@@ -308,9 +308,9 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "2efaa7aa28b9",
-   "c": "c04e33f547a0",
-   "d": "2026-12-05"
+   "h": "b37101925dbe",
+   "c": "4b0f97b85a30",
+   "d": "2026-12-07"
   },
   "/privacidade/": {
    "h": "a0a809fd1a4d",
@@ -973,12 +973,12 @@
    "d": "2026-10-03"
   },
   "/produto/chicote-de-alimentacao-compativel-com-gm-onix-2021-sem--ftca-gm-0018c-rz/": {
-   "h": "9f1c08bf2d7f",
+   "h": "531e3e70eaf8",
    "c": "b30492b6531a",
    "d": "2026-10-03"
   },
   "/produto/chicote-de-alimentacao-compativel-com-gm-s10-ar-digital--ftca-gm-0020c-rz/": {
-   "h": "4058f7d9f628",
+   "h": "32e3f0b7326e",
    "c": "1d6ed246f246",
    "d": "2026-10-06"
   },
@@ -2758,7 +2758,7 @@
    "d": "2026-10-03"
   },
   "/produto/pc-joker-king-unificado-jeep-compass-2011-16-chrysler-300c--kpc-jecy-0024c/": {
-   "h": "05ce2f437210",
+   "h": "2a7bafcf9518",
    "c": "4880ada71d83",
    "d": "2026-10-03"
   },
@@ -2808,9 +2808,14 @@
    "d": "2026-10-03"
   },
   "/produto/power-cables-ace-series-para-gm-unificado-padrao-cruze-2012--ftca-gm-0016c-rz/": {
-   "h": "a42d35d6f23a",
+   "h": "c3b72b23b361",
    "c": "0c8e71b9b9ba",
    "d": "2026-10-06"
+  },
+  "/produto/power-cables-ace-series-para-honda-unificado-padrao-civic--apc-ho-0048c/": {
+   "h": "59fba4c96e98",
+   "c": "8fd8ac1d171d",
+   "d": "2026-12-07"
   },
   "/produto/power-cables-ace-series-para-hyundai-kia-unificado-padrao--kpc-hyki-3061w/": {
    "h": "9c816180819f",
@@ -3381,7 +3386,6 @@
   "89-m4a": "2026-10-23",
   "af10000123": "2026-10-26",
   "af10000294": "2026-10-08",
-  "apc-ho-0048c": "2026-11-18",
   "blackbox-pro": "2026-10-30",
   "cpaa-32209ax": "2026-10-30",
   "fdi-mp5": "2026-10-30",
