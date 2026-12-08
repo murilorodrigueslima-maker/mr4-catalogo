@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 604,
+ "ativos": 606,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -43,9 +43,9 @@
    "d": "2026-12-01"
   },
   "/categoria/chave/": {
-   "h": "391e4b68d3be",
-   "c": "3607ca262506",
-   "d": "2026-11-28"
+   "h": "5286d9ca8977",
+   "c": "18b665d448bd",
+   "d": "2026-12-08"
   },
   "/categoria/chicotes/": {
    "h": "a540bcf7df79",
@@ -283,9 +283,9 @@
    "d": "2026-10-03"
   },
   "/marca/rpx/": {
-   "h": "a720e35d3f0c",
-   "c": "4b1253a6bebb",
-   "d": "2026-11-18"
+   "h": "1e50766d5f44",
+   "c": "5db26590a421",
+   "d": "2026-12-08"
   },
   "/marca/tarponn/": {
    "h": "7b5a86f67a32",
@@ -308,9 +308,9 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "b37101925dbe",
-   "c": "4b0f97b85a30",
-   "d": "2026-12-07"
+   "h": "d0ca82e4b578",
+   "c": "84b1105b990e",
+   "d": "2026-12-08"
   },
   "/privacidade/": {
    "h": "a0a809fd1a4d",
@@ -813,12 +813,12 @@
    "d": "2026-10-06"
   },
   "/produto/chave-canivete-gm-2bt-positron-flex--rpx009/": {
-   "h": "010f84518a31",
+   "h": "cda76a7f6fec",
    "c": "848f27459114",
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-gm-2bt-universal--rpx035/": {
-   "h": "84ba0522c456",
+   "h": "72053c73a36a",
    "c": "63b065a77ef5",
    "d": "2026-10-03"
   },
@@ -828,12 +828,12 @@
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-gm-3bt-universal--rpx036/": {
-   "h": "9e072c21402c",
+   "h": "3cf2c41cec54",
    "c": "014308ad6392",
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-gm-nova-positron-flex--rpx032/": {
-   "h": "3e4f3abdc227",
+   "h": "4d0fdd7c3252",
    "c": "140fee320344",
    "d": "2026-10-03"
   },
@@ -938,17 +938,22 @@
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-volkswagen-2bt-positron-flex--rpx008/": {
-   "h": "2e085a02fcff",
+   "h": "34b219314983",
    "c": "a1475ec941f4",
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-volkswagen-2bt-universal--rpx026/": {
-   "h": "9b015adf7417",
+   "h": "2a7cea899188",
    "c": "055f6fc2db2f",
    "d": "2026-10-03"
   },
+  "/produto/chave-canivete-volkswagen-3bt-positron-flex--rpx007/": {
+   "h": "4da8ef1abb75",
+   "c": "1cb624ac36b9",
+   "d": "2026-12-08"
+  },
   "/produto/chave-canivete-volkswagen-3bt-universal--rpx025/": {
-   "h": "46eeed0e7039",
+   "h": "aa303bfffb10",
    "c": "a622590f9f55",
    "d": "2026-10-03"
   },
@@ -1061,6 +1066,11 @@
    "h": "722cf57299c3",
    "c": "c6f5e0bf055c",
    "d": "2026-10-03"
+  },
+  "/produto/controle-cabeca-fiat-positron-flex--rpx005/": {
+   "h": "4286d13fb3f0",
+   "c": "ea220f0ba22f",
+   "d": "2026-12-08"
   },
   "/produto/controle-fiat-universal--rpx023/": {
    "h": "bc02bf5b10aa",
@@ -3414,8 +3424,6 @@
   "p17-hb4": "2026-11-30",
   "p17h27": "2026-11-23",
   "p17hb3": "2026-12-03",
-  "rpx005": "2026-10-19",
-  "rpx007": "2026-11-18",
   "sm09-0411-v1": "2026-10-07",
   "sm10-0028-v1": "2026-10-21",
   "tp-6168": "2026-11-30"
