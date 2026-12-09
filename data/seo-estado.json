@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 608,
+ "ativos": 615,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -68,8 +68,8 @@
    "d": "2026-12-05"
   },
   "/categoria/geral/": {
-   "h": "76c1b957b2b6",
-   "c": "60d0ee3843a1",
+   "h": "6061c12f6028",
+   "c": "5ecfc51aac73",
    "d": "2026-12-09"
   },
   "/categoria/interruptores/": {
@@ -78,8 +78,8 @@
    "d": "2026-12-01"
   },
   "/categoria/lampada-de-led/": {
-   "h": "40176697b343",
-   "c": "64b14763a941",
+   "h": "e6609704d9a9",
+   "c": "1b52d375473e",
    "d": "2026-12-09"
   },
   "/categoria/lampadas-halogenas/": {
@@ -712,10 +712,25 @@
    "c": "f5623d37206a",
    "d": "2026-10-03"
   },
+  "/produto/capa-protetora-de-silicone-para-chave-canivete-chevrolet--ld-019/": {
+   "h": "70dc5419ba88",
+   "c": "d1d87099c9b7",
+   "d": "2026-12-09"
+  },
   "/produto/capa-protetora-de-silicone-para-chave-canivete-fiat-bravo--ld-011/": {
    "h": "5726f7c1768a",
    "c": "cb4e7bc468e2",
    "d": "2026-10-19"
+  },
+  "/produto/capa-protetora-de-silicone-para-chave-canivete-fiat-toro--ld-020/": {
+   "h": "506c7710e5dd",
+   "c": "6c386fc57eaa",
+   "d": "2026-12-09"
+  },
+  "/produto/capa-protetora-de-silicone-para-chave-canivete-volkswagen--ld-021/": {
+   "h": "1eb68ebde40d",
+   "c": "e3a151b7ae4b",
+   "d": "2026-12-09"
   },
   "/produto/capa-protetora-de-silicone-para-chave-canivete-vw-polo--ld-009/": {
    "h": "5f3aa43e6f88",
@@ -726,6 +741,21 @@
    "h": "b40261b7b3dd",
    "c": "41508c1d1d2a",
    "d": "2026-10-19"
+  },
+  "/produto/capa-protetora-de-silicone-para-chave-chevrolet-s10-e-cruze--ld-016/": {
+   "h": "e3871405af3b",
+   "c": "2b3c7631ce43",
+   "d": "2026-12-09"
+  },
+  "/produto/capa-protetora-de-silicone-para-chave-gm-presenca-2-botoes--ld-017/": {
+   "h": "b9c00f464226",
+   "c": "3b757374aff3",
+   "d": "2026-12-09"
+  },
+  "/produto/capa-protetora-de-silicone-para-chave-jeep-compass--ld-018/": {
+   "h": "9b06221c1a87",
+   "c": "2797bb2b7c22",
+   "d": "2026-12-09"
   },
   "/produto/capa-protetora-de-tpu-para-chave-byd-seal-dolphin-e-song--ld-001/": {
    "h": "d86821b3ea9e",
@@ -781,6 +811,11 @@
    "h": "f4603c9459a4",
    "c": "605f6b1592f3",
    "d": "2026-10-19"
+  },
+  "/produto/capa-protetora-de-tpu-para-chave-toyota-hilux-sw4-e-rav4--ld-015/": {
+   "h": "acd6a4c0ced4",
+   "c": "2b969971b49b",
+   "d": "2026-12-09"
   },
   "/produto/capa-protetora-de-tpu-para-chave-toyota-sw4-e-hilux-srv-srx--ld-006/": {
    "h": "0c92aab20d9f",
@@ -1708,7 +1743,7 @@
    "d": "2026-10-03"
   },
   "/produto/kit-led-full-mini-r8-chip-csp-2-lamp-12v-30000lm-6500k-h4-2--sc-r8mini-h4-sc/": {
-   "h": "7bebcd2ab2c3",
+   "h": "ff936d678527",
    "c": "d51706046319",
    "d": "2026-10-03"
   },
@@ -1833,7 +1868,7 @@
    "d": "2026-10-03"
   },
   "/produto/lampada-clear-2-polos-p21-5w-12v-caixa-10un--1025004/": {
-   "h": "dc4bb240c318",
+   "h": "d93f5f972860",
    "c": "acfd62f997ca",
    "d": "2026-12-01"
   },
@@ -1933,7 +1968,7 @@
    "d": "2026-10-03"
   },
   "/produto/lampada-halogena-pr21w-1-polo-12v-pacote-c-10-uni--1025007/": {
-   "h": "bdc9ac9139fc",
+   "h": "44407d36fede",
    "c": "58b463114995",
    "d": "2026-12-09"
   },
@@ -1988,7 +2023,7 @@
    "d": "2026-10-03"
   },
   "/produto/lampada-super-branca-8500k-hb4-12v-50w-pacote-c-10-uns--1011hb4/": {
-   "h": "daaa5be53c8a",
+   "h": "a6776d7aff8b",
    "c": "236175cbbffe",
    "d": "2026-12-09"
   },
@@ -2098,7 +2133,7 @@
    "d": "2026-10-29"
   },
   "/produto/led-laser-h4-de-alta-potencia-com-projetor-60w-6500k-12v-24v--1026h4/": {
-   "h": "f3b8c642db45",
+   "h": "93a38358ec3d",
    "c": "08d3ecb40bea",
    "d": "2026-10-03"
   },
@@ -2118,27 +2153,27 @@
    "d": "2026-12-09"
   },
   "/produto/luminaria-72-led-12w-bivolt-asx5030--2285-3/": {
-   "h": "af35b8ad97c3",
+   "h": "f3e153f135bd",
    "c": "2cf4d590df4b",
    "d": "2026-10-09"
   },
   "/produto/m7-9005-m7-9005-kit-led-super-canbus-12v-45w-chip-csp--001058/": {
-   "h": "236d0717c347",
+   "h": "17ca87060ed2",
    "c": "e288652e5645",
    "d": "2026-10-03"
   },
   "/produto/m7-9006-m7-9006-kit-led-super-canbus-12v-45w-chip-csp--001057/": {
-   "h": "8dfa73e56c9b",
+   "h": "f51aa08763c0",
    "c": "0fb41f216da5",
    "d": "2026-10-03"
   },
   "/produto/m7-h1-m7-h1-kit-led-super-canbus-12v-45w-chip-csp--001054/": {
-   "h": "61611feab958",
+   "h": "674d629e067b",
    "c": "231e848004f4",
    "d": "2026-10-03"
   },
   "/produto/m7-h16-m7-h16-kit-led-super-canbus-12v-45w-chip-csp--001059/": {
-   "h": "5363412bc4aa",
+   "h": "a9e8859aa929",
    "c": "dfd6876f782d",
    "d": "2026-10-03"
   },
@@ -3278,7 +3313,7 @@
    "d": "2026-10-03"
   },
   "/produto/trava-antifurto-para-estepe-hilux--mk5001/": {
-   "h": "83c4e7caa81d",
+   "h": "ab22a9eff2da",
    "c": "ecf2fc33ce58",
    "d": "2026-10-03"
   },
