@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 602,
+ "ativos": 608,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -68,8 +68,8 @@
    "d": "2026-12-05"
   },
   "/categoria/geral/": {
-   "h": "499f4cb227ef",
-   "c": "3c7e3b1333ee",
+   "h": "76c1b957b2b6",
+   "c": "60d0ee3843a1",
    "d": "2026-12-09"
   },
   "/categoria/interruptores/": {
@@ -78,8 +78,8 @@
    "d": "2026-12-01"
   },
   "/categoria/lampada-de-led/": {
-   "h": "e6609704d9a9",
-   "c": "1b52d375473e",
+   "h": "40176697b343",
+   "c": "64b14763a941",
    "d": "2026-12-09"
   },
   "/categoria/lampadas-halogenas/": {
@@ -88,9 +88,9 @@
    "d": "2026-12-08"
   },
   "/categoria/leds-interno-externo/": {
-   "h": "e41d9888c55f",
-   "c": "2c5200a8053e",
-   "d": "2026-12-04"
+   "h": "6662841b3c3a",
+   "c": "426325721d40",
+   "d": "2026-12-09"
   },
   "/categoria/modulos/": {
    "h": "fd9d48f1048e",
@@ -158,8 +158,8 @@
    "d": "2026-10-03"
   },
   "/categoria/soquetes/": {
-   "h": "f773a8b954fa",
-   "c": "0705b3f18bff",
+   "h": "14d5e1c60740",
+   "c": "709eb9dc47ae",
    "d": "2026-12-09"
   },
   "/categoria/terminais/": {
@@ -258,8 +258,8 @@
    "d": "2026-12-01"
   },
   "/marca/ldcar/": {
-   "h": "c0e0f88c291e",
-   "c": "c70a07a94990",
+   "h": "0883b9307128",
+   "c": "8e6d74840822",
    "d": "2026-12-09"
   },
   "/marca/look-out/": {
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "ae6c24e5c3cb",
-   "c": "2560fcb02057",
+   "h": "970726268729",
+   "c": "a9f61433711f",
    "d": "2026-12-09"
   },
   "/privacidade/": {
@@ -708,7 +708,7 @@
    "d": "2026-11-20"
   },
   "/produto/canbus-t10-adaptador--mr-100/": {
-   "h": "7862ea5bc569",
+   "h": "32edcd5b5108",
    "c": "f5623d37206a",
    "d": "2026-10-03"
   },
@@ -1627,6 +1627,16 @@
    "c": "a15cb16d4f10",
    "d": "2026-10-03"
   },
+  "/produto/kit-1-polo-ambar-canbus-36-leds-30w-2500lm-com-cooler--1156-3014-36smambar/": {
+   "h": "9ea964a5d443",
+   "c": "12bb762dba5a",
+   "d": "2026-12-09"
+  },
+  "/produto/kit-1-polo-branco-canbus-36-leds-30w-2500lm-com-cooler--1156-3014-36smwhite/": {
+   "h": "1af922fe5916",
+   "c": "9dcc8c7d38b8",
+   "d": "2026-12-09"
+  },
   "/produto/kit-2-resistor-canceller-50w-cambus-universal--ld0003/": {
    "h": "93a0b09d3465",
    "c": "bb537b45428a",
@@ -1698,7 +1708,7 @@
    "d": "2026-10-03"
   },
   "/produto/kit-led-full-mini-r8-chip-csp-2-lamp-12v-30000lm-6500k-h4-2--sc-r8mini-h4-sc/": {
-   "h": "ff936d678527",
+   "h": "7bebcd2ab2c3",
    "c": "d51706046319",
    "d": "2026-10-03"
   },
@@ -1823,7 +1833,7 @@
    "d": "2026-10-03"
   },
   "/produto/lampada-clear-2-polos-p21-5w-12v-caixa-10un--1025004/": {
-   "h": "15516efe4891",
+   "h": "dc4bb240c318",
    "c": "acfd62f997ca",
    "d": "2026-12-01"
   },
@@ -1923,7 +1933,7 @@
    "d": "2026-10-03"
   },
   "/produto/lampada-halogena-pr21w-1-polo-12v-pacote-c-10-uni--1025007/": {
-   "h": "7e65ed867946",
+   "h": "98bdb4117b39",
    "c": "d6c9d5a029f1",
    "d": "2026-10-12"
   },
@@ -1978,7 +1988,7 @@
    "d": "2026-10-03"
   },
   "/produto/lampada-super-branca-8500k-hb4-12v-50w-pacote-c-10-uns--1011hb4/": {
-   "h": "3c92056ec03c",
+   "h": "6720defc0fc3",
    "c": "d429cda404f9",
    "d": "2026-12-01"
   },
@@ -2048,7 +2058,7 @@
    "d": "2026-10-03"
   },
   "/produto/lanterna-de-placa-6-led-bivolt-asx5201--3973-8/": {
-   "h": "a8c11c88af9f",
+   "h": "03df5971a7eb",
    "c": "89a14e7d9fed",
    "d": "2026-10-03"
   },
@@ -2068,9 +2078,14 @@
    "d": "2026-10-03"
   },
   "/produto/led-31mm-interno-smd--2077699943404/": {
-   "h": "308f4e5ca06a",
+   "h": "c950d46f252f",
    "c": "3b0a628f5d93",
    "d": "2026-10-03"
+  },
+  "/produto/led-69-8-leds--mr-320/": {
+   "h": "e68d8c0ebdcb",
+   "c": "7634a057b9fa",
+   "d": "2026-12-09"
   },
   "/produto/led-drl-seta-universal-ldcar--ldcar01/": {
    "h": "a6eab0c029c3",
@@ -2083,7 +2098,7 @@
    "d": "2026-10-29"
   },
   "/produto/led-laser-h4-de-alta-potencia-com-projetor-60w-6500k-12v-24v--1026h4/": {
-   "h": "93a38358ec3d",
+   "h": "f3b8c642db45",
    "c": "08d3ecb40bea",
    "d": "2026-10-03"
   },
@@ -2093,32 +2108,37 @@
    "d": "2026-10-03"
   },
   "/produto/led-t10-26-smd--mr-005/": {
-   "h": "597ebb69013f",
+   "h": "cfc236d1ff44",
    "c": "c5b6132e876f",
    "d": "2026-10-03"
   },
+  "/produto/led-t15-45-smd--2075497068008/": {
+   "h": "43427f4ee50f",
+   "c": "383faf5aab49",
+   "d": "2026-12-09"
+  },
   "/produto/luminaria-72-led-12w-bivolt-asx5030--2285-3/": {
-   "h": "f3e153f135bd",
+   "h": "af35b8ad97c3",
    "c": "2cf4d590df4b",
    "d": "2026-10-09"
   },
   "/produto/m7-9005-m7-9005-kit-led-super-canbus-12v-45w-chip-csp--001058/": {
-   "h": "17ca87060ed2",
+   "h": "236d0717c347",
    "c": "e288652e5645",
    "d": "2026-10-03"
   },
   "/produto/m7-9006-m7-9006-kit-led-super-canbus-12v-45w-chip-csp--001057/": {
-   "h": "f51aa08763c0",
+   "h": "8dfa73e56c9b",
    "c": "0fb41f216da5",
    "d": "2026-10-03"
   },
   "/produto/m7-h1-m7-h1-kit-led-super-canbus-12v-45w-chip-csp--001054/": {
-   "h": "674d629e067b",
+   "h": "61611feab958",
    "c": "231e848004f4",
    "d": "2026-10-03"
   },
   "/produto/m7-h16-m7-h16-kit-led-super-canbus-12v-45w-chip-csp--001059/": {
-   "h": "a9e8859aa929",
+   "h": "5363412bc4aa",
    "c": "dfd6876f782d",
    "d": "2026-10-03"
   },
@@ -2773,12 +2793,12 @@
    "d": "2026-10-03"
   },
   "/produto/placa-24-leds-premium--mr-006/": {
-   "h": "fe0f0be1089d",
+   "h": "ce67dcdd5043",
    "c": "54619c168903",
    "d": "2026-10-24"
   },
   "/produto/placa-48-leds-premium--mr-052/": {
-   "h": "4dc5ebfa4701",
+   "h": "c0313dc94095",
    "c": "dafcc23b0b62",
    "d": "2026-11-16"
   },
@@ -2913,7 +2933,7 @@
    "d": "2026-10-03"
   },
   "/produto/soquete-9005-hb3-ceramica-ldcar--ldcar023/": {
-   "h": "67f089eb80aa",
+   "h": "221b0d5e2501",
    "c": "f182d1fff838",
    "d": "2026-10-03"
   },
@@ -2928,7 +2948,7 @@
    "d": "2026-10-03"
   },
   "/produto/soquete-9006-hb4-ceramica-ldcar--ldcar024/": {
-   "h": "4cd48b3c3bb2",
+   "h": "415de17b98a3",
    "c": "3672325227c2",
    "d": "2026-10-03"
   },
@@ -2943,7 +2963,7 @@
    "d": "2026-10-13"
   },
   "/produto/soquete-h4-ceramica-ldcar--ldcar025/": {
-   "h": "7c8bd031b83c",
+   "h": "09858ef9bf09",
    "c": "9d55fda01904",
    "d": "2026-11-16"
   },
@@ -2961,6 +2981,11 @@
    "h": "65e28a7f58cf",
    "c": "b05372ed7524",
    "d": "2026-11-16"
+  },
+  "/produto/soquete-h8-h11-ceramico-ldcar--ldcar022/": {
+   "h": "3b741dc3fee5",
+   "c": "426ab18709ba",
+   "d": "2026-12-09"
   },
   "/produto/soquete-h8-h11-plastico-2031--tp-2031/": {
    "h": "84f788ea93f4",
@@ -3047,28 +3072,33 @@
    "c": "b0ebd3c824c8",
    "d": "2026-10-03"
   },
+  "/produto/t10-12-smd-cambus-premium--ld0004/": {
+   "h": "63805bde40cd",
+   "c": "962da37cf0d2",
+   "d": "2026-12-09"
+  },
   "/produto/t10-24-smd-cambus-premium--mr-003/": {
-   "h": "32d527e010a0",
+   "h": "9d17579cdf2e",
    "c": "a36dd9f74b98",
    "d": "2026-10-03"
   },
   "/produto/t10-26-leds-ambar-sem-cambus--mr-101/": {
-   "h": "a95b4172e6cf",
+   "h": "0c406a70dabf",
    "c": "9acd48e05737",
    "d": "2026-11-16"
   },
   "/produto/t10-26-leds-sem-cambus--mr-099/": {
-   "h": "5fcae609a426",
+   "h": "b7b22a38f1ea",
    "c": "47fcee92540c",
    "d": "2026-10-03"
   },
   "/produto/t10-8-leds--mr-016/": {
-   "h": "6fa6825e8cc7",
+   "h": "a9dac7d0595a",
    "c": "f7ad9312ccd2",
    "d": "2026-10-03"
   },
   "/produto/t10-ceramica--ld0002/": {
-   "h": "b4c49515516f",
+   "h": "34600b0c12c8",
    "c": "39e6bb95b702",
    "d": "2026-10-03"
   },
@@ -3248,7 +3278,7 @@
    "d": "2026-10-03"
   },
   "/produto/trava-antifurto-para-estepe-hilux--mk5001/": {
-   "h": "51a3f6b314d1",
+   "h": "83c4e7caa81d",
    "c": "ecf2fc33ce58",
    "d": "2026-10-03"
   },
@@ -3353,7 +3383,6 @@
   "0202017d-e": "2026-12-02",
   "135-e": "2026-12-05",
   "202-p": "2026-11-18",
-  "2075497068008": "2026-12-04",
   "2083961711008": "2026-11-24",
   "2337-5": "2026-11-18",
   "2347-4": "2026-12-08",
@@ -3398,7 +3427,6 @@
   "ld5": "2026-12-09",
   "ldcar011": "2026-10-23",
   "ldcar012": "2026-11-25",
-  "ldcar022": "2026-12-09",
   "md09-0017-v3": "2026-10-14",
   "md09-0040-v2": "2026-11-13",
   "md09-0281-v1": "2026-10-16",
