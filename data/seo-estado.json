@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 629,
+ "ativos": 630,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -68,8 +68,8 @@
    "d": "2026-12-10"
   },
   "/categoria/geral/": {
-   "h": "787bab8b78b2",
-   "c": "152b9abcbaf8",
+   "h": "181c16c33803",
+   "c": "7dfd2719d284",
    "d": "2026-12-10"
   },
   "/categoria/interruptores/": {
@@ -702,8 +702,13 @@
    "c": "7a3454b66fa7",
    "d": "2026-10-03"
   },
+  "/produto/camera-de-seguranca-wifi-externa-giratoria-smart-full-hd--al-s827/": {
+   "h": "ecd01a180b0d",
+   "c": "7dd3be1eb57a",
+   "d": "2026-12-10"
+  },
   "/produto/camera-ip-prova-dagua-infravermelho-externa-wi-fi-hd-360-ptz--2982346656237/": {
-   "h": "287a9011238c",
+   "h": "7b8a4b8d56cc",
    "c": "ab33917dca2e",
    "d": "2026-12-10"
   },
@@ -1323,7 +1328,7 @@
    "d": "2026-10-03"
   },
   "/produto/fdm-a-agile-14-19-cobalt-sonic-onix-spin-new-prisma-d--0204022d/": {
-   "h": "1870f5fb3adb",
+   "h": "9a0f3feb6f98",
    "c": "e3b3f9588473",
    "d": "2026-12-07"
   },
@@ -2328,7 +2333,7 @@
    "d": "2026-12-10"
   },
   "/produto/mold-siena-strada-13-2-din-preta--89-j6/": {
-   "h": "bb6cbe7a3ace",
+   "h": "22856edc44bc",
    "c": "66f522e54f21",
    "d": "2026-12-10"
   },
@@ -3028,7 +3033,7 @@
    "d": "2026-10-03"
   },
   "/produto/small-hb4-ray-x-8-4000-lumens--smallhb4/": {
-   "h": "fe966e23375c",
+   "h": "de4dc0c00eda",
    "c": "10926ccf5561",
    "d": "2026-10-03"
   },
