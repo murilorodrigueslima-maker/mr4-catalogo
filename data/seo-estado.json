@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 613,
+ "ativos": 612,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -8,8 +8,8 @@
    "d": "2026-10-05"
   },
   "/categoria/alarme/": {
-   "h": "9feabf7941f6",
-   "c": "fe789cd7484d",
+   "h": "a9586101d413",
+   "c": "07c63e27d43e",
    "d": "2026-12-10"
   },
   "/categoria/alto-falantes/": {
@@ -398,17 +398,17 @@
    "d": "2026-10-05"
   },
   "/produto/alarme-al05-xr-ii--840/": {
-   "h": "08f74b1e60c5",
+   "h": "f721ec59d521",
    "c": "c0bdad5cab7c",
    "d": "2026-10-03"
   },
   "/produto/alarme-al20-xr-ii--99/": {
-   "h": "9347b3d89f25",
+   "h": "f59f29c8c57b",
    "c": "06e9c618f725",
    "d": "2026-10-03"
   },
   "/produto/alarme-al20-xr-txc--101/": {
-   "h": "0bf1d855a63c",
+   "h": "53d4c0e6da14",
    "c": "e4600e7bcc4c",
    "d": "2026-10-03"
   },
@@ -420,11 +420,6 @@
   "/produto/alarme-automotivo-fks-fk902-sb902-universal--30800352/": {
    "h": "319698c418f1",
    "c": "12ed7d73ccac",
-   "d": "2026-10-03"
-  },
-  "/produto/alarme-automotivo-linha-volkswagen-chave-canivete-e--30800437/": {
-   "h": "1e1557e17bc9",
-   "c": "aa4e18b9831a",
    "d": "2026-10-03"
   },
   "/produto/alarme-automotivo-universal-com-2x-controle-cr941-cr962-fks--30800383/": {
@@ -1363,7 +1358,7 @@
    "d": "2026-10-05"
   },
   "/produto/fk903-alf-02-controle-cr941-com-antifurto-travamento--30800342/": {
-   "h": "33cbd9143931",
+   "h": "7df723de45fe",
    "c": "b668e51cfafd",
    "d": "2026-10-06"
   },
@@ -3401,6 +3396,7 @@
   "1502032": "2026-10-24",
   "1502033": "2026-10-05",
   "1511003": "2026-11-18",
+  "30800437": "2026-12-10",
   "30800446": "2026-12-03",
   "30802047": "2026-12-10",
   "30808030": "2026-11-28",
