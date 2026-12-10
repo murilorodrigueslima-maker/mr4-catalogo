@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 612,
+ "ativos": 627,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -48,14 +48,14 @@
    "d": "2026-12-08"
   },
   "/categoria/chicotes/": {
-   "h": "a540bcf7df79",
-   "c": "3f6838b5f5ed",
-   "d": "2026-12-07"
+   "h": "fcb03226e3cd",
+   "c": "0af364da95da",
+   "d": "2026-12-10"
   },
   "/categoria/diversos/": {
-   "h": "6599c72be697",
-   "c": "1cbb0b8e4072",
-   "d": "2026-12-01"
+   "h": "593f40a71dc3",
+   "c": "de78af17c661",
+   "d": "2026-12-10"
   },
   "/categoria/farol-de-milha/": {
    "h": "2c93f5b3c90b",
@@ -63,14 +63,14 @@
    "d": "2026-12-01"
   },
   "/categoria/fusiveis/": {
-   "h": "f1a64b0d4314",
-   "c": "ba7b07c2a4ec",
-   "d": "2026-12-09"
+   "h": "4180104c63e1",
+   "c": "2802086dab7d",
+   "d": "2026-12-10"
   },
   "/categoria/geral/": {
-   "h": "6061c12f6028",
-   "c": "5ecfc51aac73",
-   "d": "2026-12-09"
+   "h": "56d085c3619c",
+   "c": "e26dc50cfa4c",
+   "d": "2026-12-10"
   },
   "/categoria/interruptores/": {
    "h": "f27124b90244",
@@ -98,19 +98,19 @@
    "d": "2026-11-12"
   },
   "/categoria/moldura/": {
-   "h": "10abab8f14c6",
-   "c": "2375009c9e6a",
-   "d": "2026-12-01"
+   "h": "a0001de663de",
+   "c": "77f37473b4d6",
+   "d": "2026-12-10"
   },
   "/categoria/moldura/chevrolet/": {
-   "h": "0406e6a70810",
-   "c": "ad7e137af3aa",
-   "d": "2026-11-23"
+   "h": "5a2c91fae1a8",
+   "c": "73c9e93bc766",
+   "d": "2026-12-10"
   },
   "/categoria/moldura/fiat/": {
-   "h": "097c2c9598c7",
-   "c": "19ee9b93552b",
-   "d": "2026-11-23"
+   "h": "6b8ad2280038",
+   "c": "006f71579e85",
+   "d": "2026-12-10"
   },
   "/categoria/moldura/honda/": {
    "h": "252174ac0e25",
@@ -118,19 +118,19 @@
    "d": "2026-11-23"
   },
   "/categoria/moldura/hyundai/": {
-   "h": "45c1e4856dee",
-   "c": "8ea69c0a91e0",
-   "d": "2026-11-23"
+   "h": "94f2d7d71f50",
+   "c": "6550ad03060e",
+   "d": "2026-12-10"
   },
   "/categoria/moldura/toyota/": {
-   "h": "65c0085c7f8b",
-   "c": "c5432ba272c9",
-   "d": "2026-12-01"
+   "h": "45e9c407e758",
+   "c": "234bbf45086b",
+   "d": "2026-12-10"
   },
   "/categoria/moldura/volkswagen/": {
-   "h": "ddab5d23121b",
-   "c": "02bc84495a4e",
-   "d": "2026-11-23"
+   "h": "fe30248b07e8",
+   "c": "2ac7644b23c6",
+   "d": "2026-12-10"
   },
   "/categoria/multimidia/": {
    "h": "9f30e42945db",
@@ -273,9 +273,9 @@
    "d": "2026-10-30"
   },
   "/marca/permak/": {
-   "h": "e042bc970c1b",
-   "c": "c26f00135659",
-   "d": "2026-12-05"
+   "h": "ff3213bef85f",
+   "c": "2f85f1d9f7ad",
+   "d": "2026-12-10"
   },
   "/marca/rayx/": {
    "h": "4867cd2ef116",
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "a6138843f99b",
-   "c": "f1a03b295530",
+   "h": "9f8e2d1c23f2",
+   "c": "9e478bf5a5eb",
    "d": "2026-12-10"
   },
   "/privacidade/": {
@@ -623,9 +623,14 @@
    "d": "2026-10-03"
   },
   "/produto/cabo-antena-gm-peugeot-2013--80-b6/": {
-   "h": "7f446d353c38",
+   "h": "8cfc82249965",
    "c": "1d78efd89525",
    "d": "2026-10-29"
+  },
+  "/produto/cabo-antena-toyota-etios-corolla-hilux--80-b9/": {
+   "h": "2293920eca26",
+   "c": "9c40f6cf2c8e",
+   "d": "2026-12-10"
   },
   "/produto/cabo-conexao-king-diamonds-series-para-hyundai-hb20-2020--kpc-hy-4067w/": {
    "h": "d26d643fcd9a",
@@ -633,7 +638,7 @@
    "d": "2026-10-03"
   },
   "/produto/cabo-de-antena-kia-hyundai--80-b11/": {
-   "h": "78a79c845a76",
+   "h": "3ac55c94f416",
    "c": "4c6bab76c003",
    "d": "2026-10-03"
   },
@@ -668,7 +673,7 @@
    "d": "2026-10-03"
   },
   "/produto/cam-re-2x1-kx3-full-hd-1080p-180-linhas-dinamicas--kc360-k510w/": {
-   "h": "801ecf78b461",
+   "h": "53dd8e8c0476",
    "c": "6fd85349aa91",
    "d": "2026-11-20"
   },
@@ -993,7 +998,7 @@
    "d": "2026-10-03"
   },
   "/produto/chicote-4-vias-injetado-fio-4-00mm--35-x2/": {
-   "h": "c4f41e9431da",
+   "h": "3869dbc970cd",
    "c": "d1c05e7e970c",
    "d": "2026-10-03"
   },
@@ -1048,14 +1053,19 @@
    "d": "2026-10-03"
   },
   "/produto/chicote-p-cd-original-toyota--35-y/": {
-   "h": "04f02e86016c",
+   "h": "a46c33013dd2",
    "c": "9695a6d2ea25",
    "d": "2026-10-06"
   },
   "/produto/chicote-p-cd-pioneer-1350-1450--35-m/": {
-   "h": "50512d6183dd",
+   "h": "a292088c59cc",
    "c": "61f3dba360c7",
    "d": "2026-10-05"
+  },
+  "/produto/chicote-p-cd-pioneer-2250-2280-4250--35-p1/": {
+   "h": "238ac06050a6",
+   "c": "74326e85eab4",
+   "d": "2026-12-10"
   },
   "/produto/chicotes-som-2-vias-2021--tp-2021/": {
    "h": "6193dcc26547",
@@ -1072,13 +1082,18 @@
    "c": "aca2a1445565",
    "d": "2026-10-03"
   },
+  "/produto/cht-canbus-linha-vw-polo-virtus-nivus-fo--31-q/": {
+   "h": "ad31f0a6b379",
+   "c": "4c8f8c450c77",
+   "d": "2026-12-10"
+  },
   "/produto/cinta-abracadeira-10cm-x-2-5mm--44/": {
-   "h": "32e9454d5c5e",
+   "h": "112ee69210d4",
    "c": "11b39f99461b",
    "d": "2026-10-03"
   },
   "/produto/cinta-abracadeira-15cm-x-3-6mm--45/": {
-   "h": "14606fa06dd4",
+   "h": "56818779b2c9",
    "c": "9e5970ebaee5",
    "d": "2026-10-03"
   },
@@ -1203,7 +1218,7 @@
    "d": "2026-10-03"
   },
   "/produto/espuma-p-chicote-s-cola--134-f/": {
-   "h": "300fdadeffe6",
+   "h": "12acb9d01d83",
    "c": "91959ef1df64",
    "d": "2026-10-05"
   },
@@ -1298,7 +1313,7 @@
    "d": "2026-10-03"
   },
   "/produto/fdm-a-agile-14-19-cobalt-sonic-onix-spin-new-prisma-d--0204022d/": {
-   "h": "e122608c2a85",
+   "h": "af7a6584fbf0",
    "c": "e3b3f9588473",
    "d": "2026-12-07"
   },
@@ -1343,7 +1358,7 @@
    "d": "2026-10-24"
   },
   "/produto/fita-dupla-face-rolo-0-90-x-90-cm--202-b/": {
-   "h": "a1e4cf588ab1",
+   "h": "6b773d170396",
    "c": "1ba306a16557",
    "d": "2026-10-03"
   },
@@ -1353,9 +1368,19 @@
    "d": "2026-10-03"
   },
   "/produto/fita-isolante-rolo-c-10m-permak--200-p/": {
-   "h": "6ed015e2ed00",
+   "h": "839e50ce0ff6",
    "c": "ab06169b1e54",
    "d": "2026-10-05"
+  },
+  "/produto/fita-isolante-rolo-c-20m-permak--202-p/": {
+   "h": "8a999b810027",
+   "c": "fe1b4bffadf5",
+   "d": "2026-12-10"
+  },
+  "/produto/fita-tecido-25m-x-19mm--208/": {
+   "h": "f0cb023fa05a",
+   "c": "99993aa624df",
+   "d": "2026-12-10"
   },
   "/produto/fk903-alf-02-controle-cr941-com-antifurto-travamento--30800342/": {
    "h": "7df723de45fe",
@@ -1367,23 +1392,38 @@
    "c": "5338816c64a6",
    "d": "2026-10-03"
   },
+  "/produto/fusivel-de-lamina-comum-10a--61-c/": {
+   "h": "759ada3318ea",
+   "c": "aa1eeb5f1bf1",
+   "d": "2026-12-10"
+  },
   "/produto/fusivel-de-lamina-comum-15a--61-d/": {
-   "h": "e64ad08e3447",
+   "h": "912b5a549974",
    "c": "26fbd314cf75",
    "d": "2026-10-03"
   },
+  "/produto/fusivel-de-lamina-comum-25a--61-f/": {
+   "h": "01fd85464323",
+   "c": "8f24f8f5f213",
+   "d": "2026-12-10"
+  },
+  "/produto/fusivel-de-lamina-comum-30a--61-g/": {
+   "h": "43cb5d0c95ca",
+   "c": "3c9565aee32b",
+   "d": "2026-12-10"
+  },
   "/produto/fusivel-de-lamina-comum-40a--61-h/": {
-   "h": "4dabbf4cb115",
+   "h": "79d69acf459f",
    "c": "4205675dec12",
    "d": "2026-10-03"
   },
   "/produto/fusivel-de-lamina-comum-5a--61-a/": {
-   "h": "aefc8575b067",
+   "h": "86da571cf84f",
    "c": "a1edd7e5ab53",
    "d": "2026-10-03"
   },
   "/produto/fusivel-de-lamina-comum-7-5a--61-b/": {
-   "h": "bf5e5dcdd3e2",
+   "h": "dd5ba313849e",
    "c": "4c0af0437f14",
    "d": "2026-10-03"
   },
@@ -1398,12 +1438,17 @@
    "d": "2026-10-29"
   },
   "/produto/fusivel-lamina-mini-20-amp--64-e/": {
-   "h": "705dd121d573",
+   "h": "b6034e47a594",
    "c": "22d84c9e351c",
    "d": "2026-10-03"
   },
+  "/produto/fusivel-lamina-mini-25-amp--64-f/": {
+   "h": "71c77d3eacd2",
+   "c": "4b0f413bd274",
+   "d": "2026-12-10"
+  },
   "/produto/fusivel-lamina-mini-30-amp--64-g/": {
-   "h": "5c9c35b95d71",
+   "h": "78bf624b420c",
    "c": "c36f1c66b5ca",
    "d": "2026-10-03"
   },
@@ -1473,7 +1518,7 @@
    "d": "2026-10-07"
   },
   "/produto/i-panel-de-09-polegadas-fiat-uno-2015-21-preto-fosco--ip09-0175-v1/": {
-   "h": "7d12e4f405be",
+   "h": "11aafc50198e",
    "c": "20edecc0cedb",
    "d": "2026-10-03"
   },
@@ -2217,8 +2262,13 @@
    "c": "cd729f06637e",
    "d": "2026-10-03"
   },
+  "/produto/mold-7-palio-attractive-12-17-blk-piano--89-j3b/": {
+   "h": "5ded1ec2fa93",
+   "c": "2b28c76ee344",
+   "d": "2026-12-10"
+  },
   "/produto/mold-adaptadora-1din-p-9-universal--89-g18/": {
-   "h": "699586a6dd96",
+   "h": "f1d77d922824",
    "c": "8a904e72651b",
    "d": "2026-10-05"
   },
@@ -2228,27 +2278,52 @@
    "d": "2026-11-17"
   },
   "/produto/mold-fiat-palio-siena-strada-2-ger-czb--89-j28c/": {
-   "h": "b259470332f2",
+   "h": "542e81f010fc",
    "c": "e45dccf7e93a",
    "d": "2026-11-17"
   },
   "/produto/mold-fiat-strada-21-24-pt-fosco-2din--89-j18/": {
-   "h": "457ecaa1bf4f",
+   "h": "35e04bc4cf61",
    "c": "b2ab2094063a",
    "d": "2026-11-17"
   },
+  "/produto/mold-gm-corsa-montana-vectra-2-din-pret--89-m1/": {
+   "h": "d117a126ad12",
+   "c": "81b0d093bb35",
+   "d": "2026-12-10"
+  },
+  "/produto/mold-gm-onix-cobalt-2din-s-pintura--89-m4a/": {
+   "h": "91b56a62d23e",
+   "c": "3923f5a719cf",
+   "d": "2026-12-10"
+  },
   "/produto/mold-gol-parati-saveiro-g4-2-din-preta--89-a6/": {
-   "h": "fb7069103f3e",
+   "h": "115e33fe7bdf",
    "c": "4f28f407d793",
    "d": "2026-10-03"
   },
   "/produto/mold-gol-voyage-saveiro-g6-2-din-preta--89-a8/": {
-   "h": "ddcfda87bffa",
+   "h": "33c7235d667b",
    "c": "3cf041a89d1d",
    "d": "2026-10-06"
   },
+  "/produto/mold-mobi-black-piano-16-19-2-din--89-e6/": {
+   "h": "ed32b7ac7d6e",
+   "c": "7b8a1d6066b9",
+   "d": "2026-12-10"
+  },
+  "/produto/mold-palio-siena-2-din-preta--89-j1/": {
+   "h": "bbcc71c53b94",
+   "c": "871c9e6cd394",
+   "d": "2026-12-10"
+  },
+  "/produto/mold-siena-strada-13-2-din-preta--89-j6/": {
+   "h": "72941ee009b4",
+   "c": "66f522e54f21",
+   "d": "2026-12-10"
+  },
   "/produto/mold-toyota-hilux-sw4-2-din--89-z3/": {
-   "h": "10a40c855390",
+   "h": "ed6e9c59f835",
    "c": "4ee7af09543d",
    "d": "2026-10-05"
   },
@@ -2268,7 +2343,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-2-din-9-hyundai-ix35-2010-19-preto-fosco-ch-joker--ip09-0085-v1/": {
-   "h": "3a880028b0c3",
+   "h": "f22851b963ec",
    "c": "8c569e0855c2",
    "d": "2026-10-03"
   },
@@ -2468,7 +2543,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-ford-ranger-simples-xl--md09-0052-v1/": {
-   "h": "983daade4100",
+   "h": "23e2c8cdccdc",
    "c": "0232004c3474",
    "d": "2026-10-03"
   },
@@ -2478,12 +2553,12 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-honda-hrv-2015-21-black--md09-0020-v1/": {
-   "h": "402ecedf4640",
+   "h": "2d480b847da0",
    "c": "709c548d37a9",
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-suzuki-vitara-2016-22--md09-0094-v2/": {
-   "h": "bf146d581c8e",
+   "h": "9c7e20871e27",
    "c": "8838dbd9924f",
    "d": "2026-10-03"
   },
@@ -2783,7 +2858,7 @@
    "d": "2026-10-03"
   },
   "/produto/par-led-atmosfera-externa-vermelho--tp-4039/": {
-   "h": "52a1fae4a206",
+   "h": "9c5e168a6796",
    "c": "1fcbd2ddc012",
    "d": "2026-10-03"
   },
@@ -2828,7 +2903,7 @@
    "d": "2026-11-16"
   },
   "/produto/porta-fusivel-lamina-max-plastico-2059--tp-2059/": {
-   "h": "326bcbc8930a",
+   "h": "f314f0c0bb82",
    "c": "3d416699ee2d",
    "d": "2026-10-06"
   },
@@ -2943,7 +3018,7 @@
    "d": "2026-10-03"
   },
   "/produto/small-hb4-ray-x-8-4000-lumens--smallhb4/": {
-   "h": "e909a92b9d1a",
+   "h": "9ebe81d48f9a",
    "c": "10926ccf5561",
    "d": "2026-10-03"
   },
@@ -3293,7 +3368,7 @@
    "d": "2026-10-03"
   },
   "/produto/toyota-hilux-2012-15-sw4-com-uma-moldura-auxiliar-para-a-c--ip09-0161-v1/": {
-   "h": "3bffacab2edd",
+   "h": "39a56b41f408",
    "c": "123faf57e42e",
    "d": "2026-10-03"
   },
@@ -3385,7 +3460,6 @@
  },
  "ausentes": {
   "46": "2026-11-26",
-  "208": "2026-11-10",
   "3196": "2026-12-01",
   "4051": "2026-10-20",
   "4116": "2026-11-18",
@@ -3404,27 +3478,17 @@
   "001053": "2026-10-29",
   "0202017d-e": "2026-12-02",
   "135-e": "2026-12-05",
-  "202-p": "2026-11-18",
   "2083961711008": "2026-11-24",
   "2337-5": "2026-11-18",
   "2347-4": "2026-12-08",
   "2699md": "2026-10-13",
   "2m-det09s": "2026-10-30",
-  "31-q": "2026-11-23",
-  "35-p1": "2026-12-04",
   "4177md": "2026-11-12",
   "5615-3": "2026-10-29",
   "5731-4": "2026-10-21",
   "5972md": "2026-10-29",
   "61-e": "2026-12-05",
-  "80-b9": "2026-11-11",
   "89-a5": "2026-11-26",
-  "89-e6": "2026-11-09",
-  "89-j1": "2026-10-31",
-  "89-j3b": "2026-10-15",
-  "89-j6": "2026-11-03",
-  "89-m1": "2026-11-19",
-  "89-m4a": "2026-10-23",
   "af10000123": "2026-10-26",
   "af10000294": "2026-10-08",
   "blackbox-pro": "2026-10-30",
