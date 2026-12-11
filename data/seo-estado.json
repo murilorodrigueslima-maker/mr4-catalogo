@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 629,
+ "ativos": 628,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -98,9 +98,9 @@
    "d": "2026-11-12"
   },
   "/categoria/moldura/": {
-   "h": "a0001de663de",
-   "c": "77f37473b4d6",
-   "d": "2026-12-10"
+   "h": "9f5cd7b461e0",
+   "c": "76de07bfea42",
+   "d": "2026-12-11"
   },
   "/categoria/moldura/chevrolet/": {
    "h": "5a2c91fae1a8",
@@ -123,9 +123,9 @@
    "d": "2026-12-10"
   },
   "/categoria/moldura/toyota/": {
-   "h": "45e9c407e758",
-   "c": "234bbf45086b",
-   "d": "2026-12-10"
+   "h": "7ed5d83e0403",
+   "c": "ada26c1a0774",
+   "d": "2026-12-11"
   },
   "/categoria/moldura/volkswagen/": {
    "h": "fe30248b07e8",
@@ -218,9 +218,9 @@
    "d": "2026-10-03"
   },
   "/marca/fitto-joker/": {
-   "h": "42568df0443c",
-   "c": "3353fc54c801",
-   "d": "2026-12-07"
+   "h": "4206eeb8b7bb",
+   "c": "e4223a98d525",
+   "d": "2026-12-11"
   },
   "/marca/fks/": {
    "h": "fded21f9082f",
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "957e1ce229ab",
-   "c": "411278d0490c",
+   "h": "a510074f0732",
+   "c": "6028c1b94a81",
    "d": "2026-12-11"
   },
   "/privacidade/": {
@@ -2338,7 +2338,7 @@
    "d": "2026-10-05"
   },
   "/produto/moldura-10-1-polegadas-compativel-com-toyota-corolla-2014-16--md10-0081-v1/": {
-   "h": "404d8d33cbb0",
+   "h": "caf1535089e6",
    "c": "df15e6ef8a6a",
    "d": "2026-10-03"
   },
@@ -2582,11 +2582,6 @@
    "c": "9df70e9ab79b",
    "d": "2026-10-03"
   },
-  "/produto/moldura-9-polegadas-compativel-com-toyota-yaris-2018-21-a-c--md09-0104-v2/": {
-   "h": "ebb053c1da9d",
-   "c": "78db86f17647",
-   "d": "2026-10-03"
-  },
   "/produto/moldura-9-polegadas-compativel-comfiat-palio-g2-2002-14--md09-0396-v1/": {
    "h": "55aed3313388",
    "c": "ef6fd71ea65d",
@@ -2618,17 +2613,17 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-plastica-9-polegadas-compativel-com-honda-civic--md09-0057-v2/": {
-   "h": "7c7c0a829e23",
+   "h": "27c81f7a55fc",
    "c": "8fc9e88e926b",
    "d": "2026-10-03"
   },
   "/produto/moldura-plastica-9-polegadas-compativel-com-honda-civic--md09-0303-v1/": {
-   "h": "144519e71c1a",
+   "h": "8774a4e3deed",
    "c": "94bac28dd368",
    "d": "2026-10-03"
   },
   "/produto/moldura-plastica-9-polegadas-compativel-com-hyundai-creta--md09-0026-v1/": {
-   "h": "80d3651f4c63",
+   "h": "0778a778c578",
    "c": "66452b55e5fb",
    "d": "2026-10-03"
   },
@@ -3525,6 +3520,7 @@
   "ldcar012": "2026-11-25",
   "md09-0017-v3": "2026-10-14",
   "md09-0040-v2": "2026-11-13",
+  "md09-0104-v2": "2026-12-11",
   "md09-0281-v1": "2026-10-16",
   "mr-300": "2026-11-17",
   "nanoh7": "2026-11-11",
