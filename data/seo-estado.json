@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 628,
+ "ativos": 629,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -68,9 +68,9 @@
    "d": "2026-12-10"
   },
   "/categoria/geral/": {
-   "h": "181c16c33803",
-   "c": "7dfd2719d284",
-   "d": "2026-12-10"
+   "h": "b23a8583214f",
+   "c": "f9ba581397a0",
+   "d": "2026-12-11"
   },
   "/categoria/interruptores/": {
    "h": "f27124b90244",
@@ -703,12 +703,12 @@
    "d": "2026-10-03"
   },
   "/produto/camera-de-seguranca-wifi-externa-giratoria-smart-full-hd--al-s827/": {
-   "h": "ecd01a180b0d",
+   "h": "b3b53d8c8ad2",
    "c": "7dd3be1eb57a",
    "d": "2026-12-10"
   },
   "/produto/camera-ip-prova-dagua-infravermelho-externa-wi-fi-hd-360-ptz--2982346656237/": {
-   "h": "7b8a4b8d56cc",
+   "h": "0d6bce9adffc",
    "c": "ab33917dca2e",
    "d": "2026-12-10"
   },
@@ -1217,13 +1217,18 @@
    "c": "89e69a07642d",
    "d": "2026-10-03"
   },
+  "/produto/d5-lampada-automotiva--fd5/": {
+   "h": "7020b3a856ae",
+   "c": "2f706fec8fb2",
+   "d": "2026-12-11"
+  },
   "/produto/dju810w-dju810w-tela-led-flexivel-7x17-3cm-5v--000947/": {
    "h": "34b75b2ac783",
    "c": "e0728e4fa479",
    "d": "2026-10-03"
   },
   "/produto/dju910w-dju910w-tela-led-flexivel-9-2x37-4cm-5v--000948/": {
-   "h": "096b49647d98",
+   "h": "07caeb7a4a68",
    "c": "56af4c5e3296",
    "d": "2026-10-03"
   },
@@ -1738,7 +1743,7 @@
    "d": "2026-10-03"
   },
   "/produto/kit-facil-bbr-240-watts-rms-4-ohms--1-16-337/": {
-   "h": "444aeb515f0c",
+   "h": "4c111f8d9e00",
    "c": "70a6305a15eb",
    "d": "2026-10-03"
   },
