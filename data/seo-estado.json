@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 629,
+ "ativos": 628,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -68,8 +68,8 @@
    "d": "2026-12-10"
   },
   "/categoria/geral/": {
-   "h": "e9664de9d8d2",
-   "c": "9c35523d5496",
+   "h": "181c16c33803",
+   "c": "7dfd2719d284",
    "d": "2026-12-14"
   },
   "/categoria/interruptores/": {
@@ -703,12 +703,12 @@
    "d": "2026-10-03"
   },
   "/produto/camera-de-seguranca-wifi-externa-giratoria-smart-full-hd--al-s827/": {
-   "h": "af817341c55d",
+   "h": "ecd01a180b0d",
    "c": "7dd3be1eb57a",
    "d": "2026-12-10"
   },
   "/produto/camera-ip-prova-dagua-infravermelho-externa-wi-fi-hd-360-ptz--2982346656237/": {
-   "h": "54421af8a30b",
+   "h": "7b8a4b8d56cc",
    "c": "ab33917dca2e",
    "d": "2026-12-10"
   },
@@ -2277,11 +2277,6 @@
    "c": "cd729f06637e",
    "d": "2026-10-03"
   },
-  "/produto/mold-7-gol-g3-pto-1un-x-1un--6209/": {
-   "h": "09cce73dad2e",
-   "c": "75fc334cd2de",
-   "d": "2026-12-14"
-  },
   "/produto/mold-7-palio-attractive-12-17-blk-piano--89-j3b/": {
    "h": "5ded1ec2fa93",
    "c": "2b28c76ee344",
@@ -2338,7 +2333,7 @@
    "d": "2026-12-10"
   },
   "/produto/mold-siena-strada-13-2-din-preta--89-j6/": {
-   "h": "daf3ff367c68",
+   "h": "22856edc44bc",
    "c": "66f522e54f21",
    "d": "2026-12-10"
   },
@@ -3028,7 +3023,7 @@
    "d": "2026-10-03"
   },
   "/produto/small-hb4-ray-x-8-4000-lumens--smallhb4/": {
-   "h": "3a3ec1878321",
+   "h": "de4dc0c00eda",
    "c": "10926ccf5561",
    "d": "2026-10-03"
   },
@@ -3475,6 +3470,7 @@
   "4116": "2026-11-18",
   "4199": "2026-10-16",
   "5676": "2026-11-14",
+  "6209": "2026-12-14",
   "15200": "2026-10-15",
   "30140": "2026-12-01",
   "1502032": "2026-10-24",
