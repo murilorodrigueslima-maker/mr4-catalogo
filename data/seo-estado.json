@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 652,
+ "ativos": 651,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -88,8 +88,8 @@
    "d": "2026-12-08"
   },
   "/categoria/leds-interno-externo/": {
-   "h": "b8be35b6d863",
-   "c": "bb4ad9945355",
+   "h": "61c89f96183f",
+   "c": "1ee7eb8c85e7",
    "d": "2026-12-15"
   },
   "/categoria/modulos/": {
@@ -258,8 +258,8 @@
    "d": "2026-12-01"
   },
   "/marca/ldcar/": {
-   "h": "4d56efd10b1f",
-   "c": "3f809d1f28e8",
+   "h": "5c9010f65196",
+   "c": "9df894e0c224",
    "d": "2026-12-15"
   },
   "/marca/look-out/": {
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "762ddcedcc4d",
-   "c": "fb3c9955dbb4",
+   "h": "b413257203cc",
+   "c": "b17b90a0305a",
    "d": "2026-12-15"
   },
   "/privacidade/": {
@@ -1223,7 +1223,7 @@
    "d": "2026-10-03"
   },
   "/produto/dju810w-dju810w-tela-led-flexivel-7x17-3cm-5v--000947/": {
-   "h": "46bf9c0fb259",
+   "h": "34b75b2ac783",
    "c": "e0728e4fa479",
    "d": "2026-10-03"
   },
@@ -1378,7 +1378,7 @@
    "d": "2026-10-06"
   },
   "/produto/fita-drl-60-cm--mr4-014/": {
-   "h": "41f4372ca6fb",
+   "h": "425a48eba095",
    "c": "88dd81625b3a",
    "d": "2026-10-24"
   },
@@ -1897,11 +1897,6 @@
    "c": "6f956f461706",
    "d": "2026-10-03"
   },
-  "/produto/kit-rgb-nano-18x1-premium-ldcar--ldcar010/": {
-   "h": "10156282d44b",
-   "c": "78d2f1d6c9e4",
-   "d": "2026-12-15"
-  },
   "/produto/kit-trava-cacamba-fcr2-nova-ranger-2024-p-tampa-c-furo-po--paktfdmn013/": {
    "h": "db80cb137966",
    "c": "646339b5f34a",
@@ -2233,12 +2228,12 @@
    "d": "2026-12-09"
   },
   "/produto/led-assoalho-rgb-12v-app-assoalho--ldcar011/": {
-   "h": "75e5d444fca2",
+   "h": "1fe550460acc",
    "c": "688f4d779817",
    "d": "2026-12-15"
   },
   "/produto/led-drl-seta-universal-ldcar--ldcar01/": {
-   "h": "a6eab0c029c3",
+   "h": "5b9e587ffe4e",
    "c": "22cdbc52b9d2",
    "d": "2026-11-16"
   },
@@ -3633,6 +3628,7 @@
   "krc3200": "2026-11-09",
   "kx1075": "2026-10-29",
   "ld5": "2026-12-09",
+  "ldcar010": "2026-12-15",
   "mr-300": "2026-11-17",
   "nanoh7": "2026-11-11",
   "p17-h11": "2026-12-09",
