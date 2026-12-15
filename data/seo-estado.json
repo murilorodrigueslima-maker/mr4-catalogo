@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 627,
+ "ativos": 630,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -58,9 +58,9 @@
    "d": "2026-12-10"
   },
   "/categoria/farol-de-milha/": {
-   "h": "2c93f5b3c90b",
-   "c": "ed9b7389291b",
-   "d": "2026-12-01"
+   "h": "ad719416d1ac",
+   "c": "2592ae179f24",
+   "d": "2026-12-15"
   },
   "/categoria/fusiveis/": {
    "h": "4180104c63e1",
@@ -88,9 +88,9 @@
    "d": "2026-12-08"
   },
   "/categoria/leds-interno-externo/": {
-   "h": "5f66f760eab0",
-   "c": "c28f33439927",
-   "d": "2026-12-11"
+   "h": "b8be35b6d863",
+   "c": "bb4ad9945355",
+   "d": "2026-12-15"
   },
   "/categoria/modulos/": {
    "h": "fd9d48f1048e",
@@ -258,9 +258,9 @@
    "d": "2026-12-01"
   },
   "/marca/ldcar/": {
-   "h": "706722a84a8e",
-   "c": "c191207ac2b6",
-   "d": "2026-12-11"
+   "h": "c96838ea9414",
+   "c": "73c9b8b2fd16",
+   "d": "2026-12-15"
   },
   "/marca/look-out/": {
    "h": "02d9267d1f7e",
@@ -308,9 +308,9 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "2be8d26b05b9",
-   "c": "7e3e48a8c985",
-   "d": "2026-12-14"
+   "h": "be4a38245b71",
+   "c": "679189c904dd",
+   "d": "2026-12-15"
   },
   "/privacidade/": {
    "h": "a0a809fd1a4d",
@@ -1218,7 +1218,7 @@
    "d": "2026-10-03"
   },
   "/produto/dju810w-dju810w-tela-led-flexivel-7x17-3cm-5v--000947/": {
-   "h": "34b75b2ac783",
+   "h": "46bf9c0fb259",
    "c": "e0728e4fa479",
    "d": "2026-10-03"
   },
@@ -1248,7 +1248,7 @@
    "d": "2026-10-03"
   },
   "/produto/farol-de-3-polegadas-blindado-12-24v-1100w-6500k-40000l--sgt3/": {
-   "h": "eef230967c03",
+   "h": "736c4f5befea",
    "c": "ee8602f5ebd9",
    "d": "2026-11-05"
   },
@@ -1327,6 +1327,11 @@
    "c": "aaa3098bcf38",
    "d": "2026-10-03"
   },
+  "/produto/farol-projetor-led-auxiliar-toyota--ldcar012/": {
+   "h": "d4adbb38f64b",
+   "c": "8e359af098cd",
+   "d": "2026-12-15"
+  },
   "/produto/fdm-a-agile-14-19-cobalt-sonic-onix-spin-new-prisma-d--0204022d/": {
    "h": "9a0f3feb6f98",
    "c": "e3b3f9588473",
@@ -1368,7 +1373,7 @@
    "d": "2026-10-06"
   },
   "/produto/fita-drl-60-cm--mr4-014/": {
-   "h": "c184d70fa8a2",
+   "h": "41f4372ca6fb",
    "c": "88dd81625b3a",
    "d": "2026-10-24"
   },
@@ -1718,7 +1723,7 @@
    "d": "2026-12-09"
   },
   "/produto/kit-2-resistor-canceller-50w-cambus-universal--ld0003/": {
-   "h": "64be191b2b65",
+   "h": "9b9372b6cbd2",
    "c": "bb537b45428a",
    "d": "2026-10-30"
   },
@@ -1743,12 +1748,12 @@
    "d": "2026-10-03"
   },
   "/produto/kit-farol-de-milha-led-diversos-12v-asx4403--5729-7/": {
-   "h": "0875a677c824",
+   "h": "cd2745f3aea3",
    "c": "8ca9ae915fa1",
    "d": "2026-10-09"
   },
   "/produto/kit-farol-de-milha-led-fiat-12v-asx4402--5730-5/": {
-   "h": "ad1a59a59113",
+   "h": "04ee0a524ba7",
    "c": "8cf61dfdc6f6",
    "d": "2026-10-03"
   },
@@ -1758,7 +1763,7 @@
    "d": "2026-10-06"
   },
   "/produto/kit-farol-de-milha-led-vw-g5-12v-asx4410--asx4410/": {
-   "h": "d6ff50ba8bec",
+   "h": "3763d8bf1db9",
    "c": "a3f91e9276d0",
    "d": "2026-10-03"
   },
@@ -1836,6 +1841,11 @@
    "h": "73fc18404ceb",
    "c": "6f956f461706",
    "d": "2026-10-03"
+  },
+  "/produto/kit-rgb-nano-18x1-premium-ldcar--ldcar010/": {
+   "h": "10156282d44b",
+   "c": "78d2f1d6c9e4",
+   "d": "2026-12-15"
   },
   "/produto/kit-trava-cacamba-fcr2-nova-ranger-2024-p-tampa-c-furo-po--paktfdmn013/": {
    "h": "db80cb137966",
@@ -2143,7 +2153,7 @@
    "d": "2026-10-03"
   },
   "/produto/laterna-carretinha-cristal-standard-12v-asx5313--5711-6/": {
-   "h": "dad893e4a3aa",
+   "h": "3d87b03171be",
    "c": "2e65954c094f",
    "d": "2026-10-09"
   },
@@ -2167,8 +2177,13 @@
    "c": "7634a057b9fa",
    "d": "2026-12-09"
   },
+  "/produto/led-assoalho-rgb-12v-app-assoalho--ldcar011/": {
+   "h": "75e5d444fca2",
+   "c": "688f4d779817",
+   "d": "2026-12-15"
+  },
   "/produto/led-drl-seta-universal-ldcar--ldcar01/": {
-   "h": "5b9e587ffe4e",
+   "h": "a6eab0c029c3",
    "c": "22cdbc52b9d2",
    "d": "2026-11-16"
   },
@@ -2183,7 +2198,7 @@
    "d": "2026-10-03"
   },
   "/produto/led-mini-cyber-23mm-universal-6w-e-120-lumens-cada-luz--ldcar030/": {
-   "h": "76144a62c45b",
+   "h": "b595e7811dd1",
    "c": "4b99e5b71475",
    "d": "2026-10-03"
   },
@@ -3513,9 +3528,6 @@
   "krc3200": "2026-11-09",
   "kx1075": "2026-10-29",
   "ld5": "2026-12-09",
-  "ldcar010": "2026-12-11",
-  "ldcar011": "2026-10-23",
-  "ldcar012": "2026-11-25",
   "md09-0017-v3": "2026-10-14",
   "md09-0040-v2": "2026-11-13",
   "md09-0104-v2": "2026-12-11",
