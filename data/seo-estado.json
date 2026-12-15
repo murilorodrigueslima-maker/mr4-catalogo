@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 630,
+ "ativos": 652,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -48,9 +48,9 @@
    "d": "2026-12-08"
   },
   "/categoria/chicotes/": {
-   "h": "fcb03226e3cd",
-   "c": "0af364da95da",
-   "d": "2026-12-10"
+   "h": "9406343e719d",
+   "c": "6690728906bd",
+   "d": "2026-12-15"
   },
   "/categoria/diversos/": {
    "h": "593f40a71dc3",
@@ -98,39 +98,39 @@
    "d": "2026-11-12"
   },
   "/categoria/moldura/": {
-   "h": "9f5cd7b461e0",
-   "c": "76de07bfea42",
-   "d": "2026-12-11"
+   "h": "dd3f66b81772",
+   "c": "bb6b7ae2e6f9",
+   "d": "2026-12-15"
   },
   "/categoria/moldura/chevrolet/": {
-   "h": "5a2c91fae1a8",
-   "c": "73c9e93bc766",
-   "d": "2026-12-10"
+   "h": "191def817404",
+   "c": "d4ba647d1560",
+   "d": "2026-12-15"
   },
   "/categoria/moldura/fiat/": {
-   "h": "6b8ad2280038",
-   "c": "006f71579e85",
-   "d": "2026-12-10"
+   "h": "8f3de8595e2c",
+   "c": "756b67620f42",
+   "d": "2026-12-15"
   },
   "/categoria/moldura/honda/": {
-   "h": "252174ac0e25",
-   "c": "4dc9c796901b",
-   "d": "2026-11-23"
+   "h": "2e671b77e626",
+   "c": "c8cb6188bdeb",
+   "d": "2026-12-15"
   },
   "/categoria/moldura/hyundai/": {
-   "h": "94f2d7d71f50",
-   "c": "6550ad03060e",
-   "d": "2026-12-10"
+   "h": "8b89827aa401",
+   "c": "472e74a60d2f",
+   "d": "2026-12-15"
   },
   "/categoria/moldura/toyota/": {
-   "h": "7ed5d83e0403",
-   "c": "ada26c1a0774",
-   "d": "2026-12-11"
+   "h": "a890aa5d8c8c",
+   "c": "d332d97ad161",
+   "d": "2026-12-15"
   },
   "/categoria/moldura/volkswagen/": {
-   "h": "fe30248b07e8",
-   "c": "2ac7644b23c6",
-   "d": "2026-12-10"
+   "h": "ab81d1a7cb2d",
+   "c": "09500787d491",
+   "d": "2026-12-15"
   },
   "/categoria/multimidia/": {
    "h": "9f30e42945db",
@@ -218,9 +218,9 @@
    "d": "2026-10-03"
   },
   "/marca/fitto-joker/": {
-   "h": "4206eeb8b7bb",
-   "c": "e4223a98d525",
-   "d": "2026-12-11"
+   "h": "4b21c30d5284",
+   "c": "720f4de99e99",
+   "d": "2026-12-15"
   },
   "/marca/fks/": {
    "h": "fded21f9082f",
@@ -238,9 +238,9 @@
    "d": "2026-10-03"
   },
   "/marca/joker/": {
-   "h": "f446aecf43ae",
-   "c": "ec57bd351f67",
-   "d": "2026-11-23"
+   "h": "23c1dbc46b68",
+   "c": "c7fba891240f",
+   "d": "2026-12-15"
   },
   "/marca/knup/": {
    "h": "0d3c66e39a00",
@@ -258,8 +258,8 @@
    "d": "2026-12-01"
   },
   "/marca/ldcar/": {
-   "h": "c96838ea9414",
-   "c": "73c9b8b2fd16",
+   "h": "4d56efd10b1f",
+   "c": "3f809d1f28e8",
    "d": "2026-12-15"
   },
   "/marca/look-out/": {
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "be4a38245b71",
-   "c": "679189c904dd",
+   "h": "762ddcedcc4d",
+   "c": "fb3c9955dbb4",
    "d": "2026-12-15"
   },
   "/privacidade/": {
@@ -1018,12 +1018,12 @@
    "d": "2026-10-03"
   },
   "/produto/chicote-de-alimentacao-compativel-com-fiat-argo-cronos-2017--ftca-fi-0034c-rz/": {
-   "h": "635716acca78",
+   "h": "57f067ac7079",
    "c": "43a907b1839e",
    "d": "2026-10-03"
   },
   "/produto/chicote-de-alimentacao-compativel-com-gm-onix-2021-sem--ftca-gm-0018c-rz/": {
-   "h": "531e3e70eaf8",
+   "h": "19741e1a013d",
    "c": "b30492b6531a",
    "d": "2026-10-03"
   },
@@ -1038,9 +1038,14 @@
    "d": "2026-10-06"
   },
   "/produto/chicote-de-alimentacao-compativel-com-gm-unificado-padrao--ftca-gm-0014c-rz/": {
-   "h": "08421aae6cb1",
+   "h": "c6b78a980520",
    "c": "d9ecf79cf53e",
    "d": "2026-10-06"
+  },
+  "/produto/chicote-de-alimentacao-compativel-com-honda-unificado--ftca-ho-0049c-rz/": {
+   "h": "e4190343939e",
+   "c": "1b1f0f18fdad",
+   "d": "2026-12-15"
   },
   "/produto/chicote-de-alimentacao-compativel-com-honda-unificado--ftca-ho-0050w/": {
    "h": "3c8ba1fff36e",
@@ -1522,25 +1527,75 @@
    "c": "889f02363b69",
    "d": "2026-10-03"
   },
+  "/produto/i-panel-10-1polegadas-compativelcom-toyota-hilux2016--ip10-0240-v1/": {
+   "h": "bac54c028557",
+   "c": "a2014198c102",
+   "d": "2026-12-15"
+  },
   "/produto/i-panel-de-09-polegadas-chevrolet-onix-2012-2019-black-piano--md09-0009-v1/": {
-   "h": "00b6e25d5099",
-   "c": "4abf2c6cf57e",
-   "d": "2026-10-03"
+   "h": "2141f58994e0",
+   "c": "72c049d35166",
+   "d": "2026-12-15"
   },
   "/produto/i-panel-de-09-polegadas-chevrolet-s10-2012-16-cinza--md09-0049-v1/": {
-   "h": "1bc153d04294",
+   "h": "e012a5559c9e",
    "c": "bfa8717bdf77",
    "d": "2026-10-07"
   },
   "/produto/i-panel-de-09-polegadas-chevrolet-s10-trailblazer-2012-16--sm09-0399-v1/": {
-   "h": "1b0631f37370",
+   "h": "38c6d3bb07f5",
    "c": "681ce8e97164",
    "d": "2026-10-07"
   },
+  "/produto/i-panel-de-09-polegadas-fiat-palio-strada-strada-adventure--md09-0017-v3/": {
+   "h": "d90adc58b1ab",
+   "c": "eba06982bc0e",
+   "d": "2026-12-15"
+  },
   "/produto/i-panel-de-09-polegadas-fiat-uno-2015-21-preto-fosco--ip09-0175-v1/": {
-   "h": "11aafc50198e",
+   "h": "4ecb915dee35",
    "c": "20edecc0cedb",
    "d": "2026-10-03"
+  },
+  "/produto/i-panel-de-09-polegadas-hyundai-i30-2008-12-a-c-analogico--ip09-0063-v1/": {
+   "h": "80f70b9d4dbd",
+   "c": "349ff8de6203",
+   "d": "2026-12-15"
+  },
+  "/produto/i-panel-de-09-polegadas-jeep-renegade-2015-22-com-escrita--ip09-0046-v1/": {
+   "h": "e0137f797b94",
+   "c": "d2ec0dc087bf",
+   "d": "2026-12-15"
+  },
+  "/produto/i-panel-de-09-polegadas-mitsubishi-l200-triton-2007-17--ip09-0065-v1/": {
+   "h": "16b262df70da",
+   "c": "8d1cfa7e835b",
+   "d": "2026-12-15"
+  },
+  "/produto/i-panel-de-09-polegadas-mitsubishi-pajero-tr4-2004-15-preto--ip09-0349-v1/": {
+   "h": "c0c820246d96",
+   "c": "2342d52c362d",
+   "d": "2026-12-15"
+  },
+  "/produto/i-panel-de-09-polegadas-renault-sandero-2008-11-prata--ip09-0067-v1/": {
+   "h": "944d147ce5a1",
+   "c": "c8b4de4c1155",
+   "d": "2026-12-15"
+  },
+  "/produto/i-panel-de-10-1-polegadas-toyota-corolla-2017-19-black--sm10-0028-v1/": {
+   "h": "20d9c2dd7a87",
+   "c": "d72899ed3697",
+   "d": "2026-12-15"
+  },
+  "/produto/i-panel-de-9-ford-ka-prata--sm09-0296-v1/": {
+   "h": "4085994d55cc",
+   "c": "ea6b67495b9d",
+   "d": "2026-12-15"
+  },
+  "/produto/i-panel-de-9-polegadas-vw-g5-gol-saveiro-voyage-2013-16--sm09-0411-v1/": {
+   "h": "cc57a345edae",
+   "c": "4ced5078a5c3",
+   "d": "2026-12-15"
   },
   "/produto/interruptor-bloqueio-logan-sandero-14--1511006/": {
    "h": "c584b8ed38f2",
@@ -2297,6 +2352,11 @@
    "c": "8a904e72651b",
    "d": "2026-10-05"
   },
+  "/produto/mold-de-09-polegadas-hyundai-hb20-2012-19-preto-fosco--ak09-hy-0380-pf/": {
+   "h": "8f8ce5dcdf4b",
+   "c": "b22fd91fea78",
+   "d": "2026-12-15"
+  },
   "/produto/mold-duster-sand-logan-oroch-kwid-2din--89-e4/": {
    "h": "327b5a69571b",
    "c": "1f050cb35947",
@@ -2313,7 +2373,7 @@
    "d": "2026-11-17"
   },
   "/produto/mold-gm-corsa-montana-vectra-2-din-pret--89-m1/": {
-   "h": "d117a126ad12",
+   "h": "adfa9223cffc",
    "c": "81b0d093bb35",
    "d": "2026-12-10"
   },
@@ -2333,7 +2393,7 @@
    "d": "2026-10-06"
   },
   "/produto/mold-mobi-black-piano-16-19-2-din--89-e6/": {
-   "h": "ed32b7ac7d6e",
+   "h": "dfc17d3601bd",
    "c": "7b8a1d6066b9",
    "d": "2026-12-10"
   },
@@ -2353,7 +2413,7 @@
    "d": "2026-10-05"
   },
   "/produto/moldura-10-1-polegadas-compativel-com-toyota-corolla-2014-16--md10-0081-v1/": {
-   "h": "caf1535089e6",
+   "h": "b5c004dfb0e8",
    "c": "df15e6ef8a6a",
    "d": "2026-10-03"
   },
@@ -2363,12 +2423,12 @@
    "d": "2026-10-05"
   },
   "/produto/moldura-2-din-9-fiat-palio-strada-palio-weekend-strada--ip09-0007-v2/": {
-   "h": "c0dcd881f66e",
+   "h": "acf512a355e6",
    "c": "797137fd9b6e",
    "d": "2026-10-03"
   },
   "/produto/moldura-2-din-9-hyundai-ix35-2010-19-preto-fosco-ch-joker--ip09-0085-v1/": {
-   "h": "f22851b963ec",
+   "h": "f35d6605c317",
    "c": "8c569e0855c2",
    "d": "2026-10-03"
   },
@@ -2388,7 +2448,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-2-din-chines-e-japones-hyundai-i30-09-12-ar-digital--3165/": {
-   "h": "b9c5d729d787",
+   "h": "abdc5ce16385",
    "c": "87a33b1e2fe6",
    "d": "2026-10-05"
   },
@@ -2403,7 +2463,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-2-din-chines-e-japones-volkswagen-up-17-21-black--4019md/": {
-   "h": "2415aa1c611a",
+   "h": "ead870e2cb27",
    "c": "ed4e4edf3654",
    "d": "2026-10-05"
   },
@@ -2493,7 +2553,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-chines-vw-new-beetle-2006-2010-preta--5899/": {
-   "h": "85cc639b3446",
+   "h": "4dc9a36e2f25",
    "c": "2d5ee686e861",
    "d": "2026-10-05"
   },
@@ -2548,22 +2608,22 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-chevrolet-cobalt-lt-ltz--md09-0111-v1/": {
-   "h": "f1d16d48012e",
+   "h": "ace983394a98",
    "c": "e5164aae9e91",
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-fiat-mobi-2016-22-preto--md09-0288-v1/": {
-   "h": "336b9c63f170",
+   "h": "6a58faa3ffa1",
    "c": "c76e393cc339",
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-fiat-palio-attractive--md09-0415-v1/": {
-   "h": "4cadcbfe5e4c",
+   "h": "03562ddedddb",
    "c": "2d3841dca9eb",
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-fiat-strada-2016-22--md09-0102-v2/": {
-   "h": "c4d36ae10969",
+   "h": "de7d8eada4d3",
    "c": "56bfee3de7fa",
    "d": "2026-10-03"
   },
@@ -2573,32 +2633,47 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-honda-civic-2012-14--md09-0058-v1/": {
-   "h": "bfe7e5f6c4ae",
+   "h": "508881446867",
    "c": "bd62eb16cf50",
    "d": "2026-10-03"
   },
+  "/produto/moldura-9-polegadas-compativel-com-honda-fit-2015-21-black--md09-0044-v1/": {
+   "h": "1adbef7d4be2",
+   "c": "55b9baf1c72b",
+   "d": "2026-12-15"
+  },
   "/produto/moldura-9-polegadas-compativel-com-honda-hrv-2015-21-black--md09-0020-v1/": {
-   "h": "2d480b847da0",
+   "h": "2dd181bc1628",
    "c": "709c548d37a9",
    "d": "2026-10-03"
   },
+  "/produto/moldura-9-polegadas-compativel-com-renault-sandero-2015-19--sm09-0002-v1/": {
+   "h": "d5c7ef6909d0",
+   "c": "c8406f8d993b",
+   "d": "2026-12-15"
+  },
   "/produto/moldura-9-polegadas-compativel-com-suzuki-vitara-2016-22--md09-0094-v2/": {
-   "h": "9c7e20871e27",
+   "h": "debfc416b276",
    "c": "8838dbd9924f",
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-toyota-corolla-2008-13--md09-0275-v1/": {
-   "h": "7d91b2f2d310",
+   "h": "22e68b16f578",
    "c": "f7258c570b25",
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-toyota-hilux-2006-15--md09-0162-v1/": {
-   "h": "7620a85d8f8e",
+   "h": "7bfdb0bc531f",
    "c": "9df70e9ab79b",
    "d": "2026-10-03"
   },
+  "/produto/moldura-9-polegadas-compativel-com-toyota-yaris-2018-21-a-c--md09-0104-v2/": {
+   "h": "e45b9e8f5c11",
+   "c": "b8e5c2f76b1f",
+   "d": "2026-12-15"
+  },
   "/produto/moldura-9-polegadas-compativel-comfiat-palio-g2-2002-14--md09-0396-v1/": {
-   "h": "55aed3313388",
+   "h": "634960de4309",
    "c": "ef6fd71ea65d",
    "d": "2026-10-03"
   },
@@ -2622,25 +2697,60 @@
    "c": "824a5705937e",
    "d": "2026-10-03"
   },
+  "/produto/moldura-chevrolet-onix-20-24-preto-fosco--md09-0400-v1/": {
+   "h": "1d5fea0ac761",
+   "c": "f511c0dd6215",
+   "d": "2026-12-15"
+  },
+  "/produto/moldura-mitsubishi-asx-2010-21-preto-fosco--md10-0069-v1/": {
+   "h": "4338ed7a8eb4",
+   "c": "ea190a26ce1c",
+   "d": "2026-12-15"
+  },
+  "/produto/moldura-plastica-9-polegadas-compativel-com-fiat-argo-2017--md09-0040-v2/": {
+   "h": "e2c857c40aa3",
+   "c": "5d05ec735b7a",
+   "d": "2026-12-15"
+  },
   "/produto/moldura-plastica-9-polegadas-compativel-com-fiat-strada--md09-0102-v1/": {
-   "h": "348b24ca9838",
+   "h": "1f5085194964",
    "c": "52f8d838378e",
    "d": "2026-10-03"
   },
+  "/produto/moldura-plastica-9-polegadas-compativel-com-ford-ranger-xlt--sm09-0054-v1/": {
+   "h": "e978819e538c",
+   "c": "c818cbd2d2fc",
+   "d": "2026-12-15"
+  },
   "/produto/moldura-plastica-9-polegadas-compativel-com-honda-civic--md09-0057-v2/": {
-   "h": "27c81f7a55fc",
+   "h": "ad474ea9f557",
    "c": "8fc9e88e926b",
    "d": "2026-10-03"
   },
   "/produto/moldura-plastica-9-polegadas-compativel-com-honda-civic--md09-0303-v1/": {
-   "h": "8774a4e3deed",
+   "h": "558d445c7f88",
    "c": "94bac28dd368",
    "d": "2026-10-03"
   },
   "/produto/moldura-plastica-9-polegadas-compativel-com-hyundai-creta--md09-0026-v1/": {
-   "h": "0778a778c578",
+   "h": "291693658788",
    "c": "66452b55e5fb",
    "d": "2026-10-03"
+  },
+  "/produto/moldura-plastica-9-polegadas-compativel-com-vw-g6-gol--md09-0278-v3/": {
+   "h": "73eb301a382b",
+   "c": "7d99eed9a91c",
+   "d": "2026-12-15"
+  },
+  "/produto/moldura-plastica-9-polegadas-compativel-com-vw-g7-g8-gol--md09-0281-v1/": {
+   "h": "82c688c96039",
+   "c": "f30256173e02",
+   "d": "2026-12-15"
+  },
+  "/produto/moldura-vw-polo-virtus-t-cross-17-22-9p-black-piano--ip09-0032-v1/": {
+   "h": "e0cff4e60008",
+   "c": "263406863649",
+   "d": "2026-12-15"
   },
   "/produto/motor-fechadura-eletrica-onix-2-prisma-fo2-original--mot-onix-2/": {
    "h": "8104a46d58fd",
@@ -2898,7 +3008,7 @@
    "d": "2026-10-03"
   },
   "/produto/pc-joker-king-vw-jetta-52-vias-posterior-a-2016-para-cable--kpc-vw-0137c/": {
-   "h": "4e41a56defd4",
+   "h": "0a7f2d6c90ac",
    "c": "4c3d74423b94",
    "d": "2026-10-03"
   },
@@ -3383,7 +3493,7 @@
    "d": "2026-10-03"
   },
   "/produto/toyota-hilux-2012-15-sw4-com-uma-moldura-auxiliar-para-a-c--ip09-0161-v1/": {
-   "h": "39a56b41f408",
+   "h": "ecc18b550278",
    "c": "123faf57e42e",
    "d": "2026-10-03"
   },
@@ -3514,13 +3624,8 @@
   "ftca-to-0128w": "2026-11-13",
   "gt10": "2026-12-09",
   "h1307": "2026-11-18",
-  "ip09-0032-v1": "2026-11-23",
-  "ip09-0046-v1": "2026-10-30",
   "ip09-0049-v1": "2026-10-07",
-  "ip09-0063-v1": "2026-10-31",
-  "ip09-0067-v1": "2026-11-16",
   "ip09-0160-v1": "2026-10-05",
-  "ip09-0349-v1": "2026-11-18",
   "k2h7": "2026-10-09",
   "kc360-k5100": "2026-12-01",
   "kc360-keco9000w": "2026-11-20",
@@ -3528,18 +3633,12 @@
   "krc3200": "2026-11-09",
   "kx1075": "2026-10-29",
   "ld5": "2026-12-09",
-  "md09-0017-v3": "2026-10-14",
-  "md09-0040-v2": "2026-11-13",
-  "md09-0104-v2": "2026-12-11",
-  "md09-0281-v1": "2026-10-16",
   "mr-300": "2026-11-17",
   "nanoh7": "2026-11-11",
   "p17-h11": "2026-12-09",
   "p17-hb4": "2026-11-30",
   "p17h27": "2026-11-23",
   "p17hb3": "2026-12-03",
-  "sm09-0411-v1": "2026-10-07",
-  "sm10-0028-v1": "2026-10-21",
   "tp-2018": "2026-12-09",
   "tp-6168": "2026-11-30"
  },
