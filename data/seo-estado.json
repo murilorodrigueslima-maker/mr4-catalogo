@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 651,
+ "ativos": 650,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -98,8 +98,8 @@
    "d": "2026-11-12"
   },
   "/categoria/moldura/": {
-   "h": "76c3f4b44b19",
-   "c": "155456749098",
+   "h": "0183084e2b8b",
+   "c": "e448c3e3d7ea",
    "d": "2026-12-21"
   },
   "/categoria/moldura/chevrolet/": {
@@ -108,9 +108,9 @@
    "d": "2026-12-15"
   },
   "/categoria/moldura/fiat/": {
-   "h": "8f3de8595e2c",
-   "c": "756b67620f42",
-   "d": "2026-12-15"
+   "h": "8f9bfcb3442c",
+   "c": "5dd86d3f321a",
+   "d": "2026-12-21"
   },
   "/categoria/moldura/honda/": {
    "h": "2e671b77e626",
@@ -273,8 +273,8 @@
    "d": "2026-10-30"
   },
   "/marca/permak/": {
-   "h": "ee1dd4e28002",
-   "c": "4a06523e6c4d",
+   "h": "07dc36e77a0e",
+   "c": "8016ba367ce8",
    "d": "2026-12-21"
   },
   "/marca/rayx/": {
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "271534956508",
-   "c": "97a8696bd19f",
+   "h": "b4984d889c9d",
+   "c": "ffbd81b5b565",
    "d": "2026-12-21"
   },
   "/privacidade/": {
@@ -2373,18 +2373,13 @@
    "d": "2026-12-15"
   },
   "/produto/mold-duster-sand-logan-oroch-kwid-2din--89-e4/": {
-   "h": "327b5a69571b",
+   "h": "8f1c0dd8602c",
    "c": "1f050cb35947",
    "d": "2026-11-17"
   },
   "/produto/mold-fiat-palio-siena-strada-2-ger-czb--89-j28c/": {
    "h": "542e81f010fc",
    "c": "e45dccf7e93a",
-   "d": "2026-11-17"
-  },
-  "/produto/mold-fiat-strada-21-24-pt-fosco-2din--89-j18/": {
-   "h": "35e04bc4cf61",
-   "c": "b2ab2094063a",
    "d": "2026-11-17"
   },
   "/produto/mold-gm-corsa-montana-vectra-2-din-pret--89-m1/": {
@@ -2398,12 +2393,12 @@
    "d": "2026-12-10"
   },
   "/produto/mold-gol-parati-saveiro-g4-2-din-preta--89-a6/": {
-   "h": "115e33fe7bdf",
+   "h": "79ace2535130",
    "c": "4f28f407d793",
    "d": "2026-10-03"
   },
   "/produto/mold-gol-voyage-saveiro-g6-2-din-preta--89-a8/": {
-   "h": "33c7235d667b",
+   "h": "ce54a676156a",
    "c": "3cf041a89d1d",
    "d": "2026-10-06"
   },
@@ -2638,7 +2633,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-ford-ranger-simples-xl--md09-0052-v1/": {
-   "h": "983daade4100",
+   "h": "12bbfaf68f70",
    "c": "0232004c3474",
    "d": "2026-10-03"
   },
@@ -3613,6 +3608,7 @@
   "61-e": "2026-12-05",
   "89-a5": "2026-11-26",
   "89-j1": "2026-12-21",
+  "89-j18": "2026-12-21",
   "af10000123": "2026-10-26",
   "blackbox-pro": "2026-10-30",
   "cpaa-32209ax": "2026-10-30",
