@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 650,
+ "ativos": 649,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -98,8 +98,8 @@
    "d": "2026-11-12"
   },
   "/categoria/moldura/": {
-   "h": "0183084e2b8b",
-   "c": "e448c3e3d7ea",
+   "h": "7a70c7da9a3f",
+   "c": "546e92ab9a9b",
    "d": "2026-12-21"
   },
   "/categoria/moldura/chevrolet/": {
@@ -108,8 +108,8 @@
    "d": "2026-12-15"
   },
   "/categoria/moldura/fiat/": {
-   "h": "8f9bfcb3442c",
-   "c": "5dd86d3f321a",
+   "h": "4216520c2299",
+   "c": "ec412da2ada6",
    "d": "2026-12-21"
   },
   "/categoria/moldura/honda/": {
@@ -273,8 +273,8 @@
    "d": "2026-10-30"
   },
   "/marca/permak/": {
-   "h": "07dc36e77a0e",
-   "c": "8016ba367ce8",
+   "h": "c6edab9ca536",
+   "c": "8c3633cb4fb2",
    "d": "2026-12-21"
   },
   "/marca/rayx/": {
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "b4984d889c9d",
-   "c": "ffbd81b5b565",
+   "h": "67fe29644477",
+   "c": "500116c07edf",
    "d": "2026-12-21"
   },
   "/privacidade/": {
@@ -2358,12 +2358,12 @@
    "d": "2026-10-03"
   },
   "/produto/mold-7-palio-attractive-12-17-blk-piano--89-j3b/": {
-   "h": "5ded1ec2fa93",
+   "h": "78528940d42b",
    "c": "2b28c76ee344",
    "d": "2026-12-10"
   },
   "/produto/mold-adaptadora-1din-p-9-universal--89-g18/": {
-   "h": "f1d77d922824",
+   "h": "86ecd872a535",
    "c": "8a904e72651b",
    "d": "2026-10-05"
   },
@@ -2377,11 +2377,6 @@
    "c": "1f050cb35947",
    "d": "2026-11-17"
   },
-  "/produto/mold-fiat-palio-siena-strada-2-ger-czb--89-j28c/": {
-   "h": "542e81f010fc",
-   "c": "e45dccf7e93a",
-   "d": "2026-11-17"
-  },
   "/produto/mold-gm-corsa-montana-vectra-2-din-pret--89-m1/": {
    "h": "adfa9223cffc",
    "c": "81b0d093bb35",
@@ -2393,12 +2388,12 @@
    "d": "2026-12-10"
   },
   "/produto/mold-gol-parati-saveiro-g4-2-din-preta--89-a6/": {
-   "h": "79ace2535130",
+   "h": "56b6c1957d96",
    "c": "4f28f407d793",
    "d": "2026-10-03"
   },
   "/produto/mold-gol-voyage-saveiro-g6-2-din-preta--89-a8/": {
-   "h": "ce54a676156a",
+   "h": "fe040522522c",
    "c": "3cf041a89d1d",
    "d": "2026-10-06"
   },
@@ -3609,6 +3604,7 @@
   "89-a5": "2026-11-26",
   "89-j1": "2026-12-21",
   "89-j18": "2026-12-21",
+  "89-j28c": "2026-12-21",
   "af10000123": "2026-10-26",
   "blackbox-pro": "2026-10-30",
   "cpaa-32209ax": "2026-10-30",
