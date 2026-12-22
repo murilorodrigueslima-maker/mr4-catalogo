@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 646,
+ "ativos": 648,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -18,8 +18,8 @@
    "d": "2026-12-12"
   },
   "/categoria/antenas/": {
-   "h": "0bb7e03e31b6",
-   "c": "0f90cbf9d1dd",
+   "h": "d47600a246ee",
+   "c": "44da221b37e2",
    "d": "2026-12-22"
   },
   "/categoria/barras-de-led/": {
@@ -43,8 +43,8 @@
    "d": "2026-12-01"
   },
   "/categoria/chave/": {
-   "h": "a932709e47bd",
-   "c": "1f0f546db8c6",
+   "h": "84c219505b71",
+   "c": "8a02ab4bdd96",
    "d": "2026-12-22"
   },
   "/categoria/chicotes/": {
@@ -273,8 +273,8 @@
    "d": "2026-10-30"
   },
   "/marca/permak/": {
-   "h": "65dc56e96b42",
-   "c": "04448c488e40",
+   "h": "c6edab9ca536",
+   "c": "8c3633cb4fb2",
    "d": "2026-12-22"
   },
   "/marca/rayx/": {
@@ -283,8 +283,8 @@
    "d": "2026-10-03"
   },
   "/marca/rpx/": {
-   "h": "13140b23f7bb",
-   "c": "45437eee6ece",
+   "h": "96f04abc8595",
+   "c": "14f03223233f",
    "d": "2026-12-22"
   },
   "/marca/tarponn/": {
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "d5bcd6a391d9",
-   "c": "2176655b61e7",
+   "h": "f746a0261f61",
+   "c": "aa8cd1182e79",
    "d": "2026-12-22"
   },
   "/privacidade/": {
@@ -458,22 +458,22 @@
    "d": "2026-11-20"
   },
   "/produto/antena-eletronica-pertronic-1000--100-h/": {
-   "h": "c253908b6a69",
+   "h": "014c50f8fc4e",
    "c": "262084bd8327",
    "d": "2026-10-06"
   },
   "/produto/antena-tubarao-shark-branca--100-m1/": {
-   "h": "a86c383ca376",
+   "h": "bc432bdf9537",
    "c": "b142ed1a612e",
    "d": "2026-10-03"
   },
   "/produto/antena-tubarao-shark-prata--100-m2/": {
-   "h": "3499c3ae6e5f",
+   "h": "a5506d8b2d01",
    "c": "49b583884e38",
    "d": "2026-10-03"
   },
   "/produto/antena-tubarao-shark-preto--100-m/": {
-   "h": "884b94c0d247",
+   "h": "f4b512dc68fb",
    "c": "0978b4644563",
    "d": "2026-11-17"
   },
@@ -481,6 +481,11 @@
    "h": "b792c1226a32",
    "c": "4b73119df33e",
    "d": "2026-10-03"
+  },
+  "/produto/antena-tubarao-shark-vermelha--100-m4/": {
+   "h": "6279188461f6",
+   "c": "373cd3be652d",
+   "d": "2026-12-22"
   },
   "/produto/antiesmagamento-2-vidros-fiat-vw-com-botao-resistivo-m-208--30801682/": {
    "h": "8f55f1956a03",
@@ -928,9 +933,14 @@
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-oca-vw-g5-2bt--rpx016/": {
-   "h": "c2c17d5ac48a",
+   "h": "46ec0f69e17d",
    "c": "f93278dfa820",
    "d": "2026-10-03"
+  },
+  "/produto/chave-canivete-oca-vw-g5-3bt--rpx015/": {
+   "h": "21aa6ea59370",
+   "c": "cf3a6446ed6f",
+   "d": "2026-12-22"
   },
   "/produto/chave-canivete-oca-vw-g6-2bt--rpx018/": {
    "h": "419229e9bae7",
@@ -963,7 +973,7 @@
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-volkswagen-2bt-positron-flex--rpx008/": {
-   "h": "699a456e7f2a",
+   "h": "34b219314983",
    "c": "a1475ec941f4",
    "d": "2026-10-03"
   },
@@ -973,12 +983,12 @@
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-volkswagen-3bt-positron-flex--rpx007/": {
-   "h": "b76c2dfba033",
+   "h": "4da8ef1abb75",
    "c": "1cb624ac36b9",
    "d": "2026-12-08"
   },
   "/produto/chave-canivete-volkswagen-3bt-universal--rpx025/": {
-   "h": "0230e2aecbe1",
+   "h": "aa303bfffb10",
    "c": "a622590f9f55",
    "d": "2026-10-03"
   },
@@ -3576,7 +3586,6 @@
   "001051": "2026-12-01",
   "001053": "2026-10-29",
   "0202017d-e": "2026-12-02",
-  "100-m4": "2026-12-22",
   "1156-3014-36smambar": "2026-12-16",
   "135-e": "2026-12-05",
   "2083961711008": "2026-11-24",
@@ -3618,7 +3627,6 @@
   "p17h27": "2026-11-23",
   "p17hb3": "2026-12-03",
   "rpx012": "2026-12-19",
-  "rpx015": "2026-12-22",
   "tp-2005": "2026-12-16",
   "tp-2018": "2026-12-09",
   "tp-6168": "2026-11-30"
