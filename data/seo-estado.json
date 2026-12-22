@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 647,
+ "ativos": 646,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -98,19 +98,19 @@
    "d": "2026-11-12"
   },
   "/categoria/moldura/": {
-   "h": "7a70c7da9a3f",
-   "c": "546e92ab9a9b",
-   "d": "2026-12-21"
+   "h": "34982fd17726",
+   "c": "a1ad5390cd19",
+   "d": "2026-12-22"
   },
   "/categoria/moldura/chevrolet/": {
-   "h": "191def817404",
-   "c": "d4ba647d1560",
-   "d": "2026-12-15"
+   "h": "c9769979e799",
+   "c": "22ccab40462d",
+   "d": "2026-12-22"
   },
   "/categoria/moldura/fiat/": {
-   "h": "4216520c2299",
-   "c": "ec412da2ada6",
-   "d": "2026-12-21"
+   "h": "2c01d05bd26d",
+   "c": "dcf64aaa4abf",
+   "d": "2026-12-22"
   },
   "/categoria/moldura/honda/": {
    "h": "2e671b77e626",
@@ -118,19 +118,19 @@
    "d": "2026-12-15"
   },
   "/categoria/moldura/hyundai/": {
-   "h": "8b89827aa401",
-   "c": "472e74a60d2f",
-   "d": "2026-12-15"
+   "h": "beca69592bf5",
+   "c": "622e77287a3b",
+   "d": "2026-12-22"
   },
   "/categoria/moldura/toyota/": {
-   "h": "a890aa5d8c8c",
-   "c": "d332d97ad161",
-   "d": "2026-12-15"
+   "h": "98feb81b476b",
+   "c": "cbe33f83835a",
+   "d": "2026-12-22"
   },
   "/categoria/moldura/volkswagen/": {
-   "h": "ab81d1a7cb2d",
-   "c": "09500787d491",
-   "d": "2026-12-15"
+   "h": "8834f8ccfcf1",
+   "c": "8319fb9f4565",
+   "d": "2026-12-22"
   },
   "/categoria/multimidia/": {
    "h": "cfcd15553ec1",
@@ -208,9 +208,9 @@
    "d": "2026-12-01"
   },
   "/marca/fiamon/": {
-   "h": "dedbd8267a2a",
-   "c": "4ae9fbc39b48",
-   "d": "2026-12-01"
+   "h": "bd7011d2faee",
+   "c": "476e2eeecd62",
+   "d": "2026-12-22"
   },
   "/marca/first-option/": {
    "h": "875826a2fe56",
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "76f3c8ede5b2",
-   "c": "c941a38d5322",
+   "h": "d5bcd6a391d9",
+   "c": "2176655b61e7",
    "d": "2026-12-22"
   },
   "/privacidade/": {
@@ -2428,7 +2428,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-2-din-chines-e-japones-honda-city-15-21-com-botao--4090/": {
-   "h": "e5ca8de45bd5",
+   "h": "7e1bc175dfe0",
    "c": "667f477a766d",
    "d": "2026-10-03"
   },
@@ -2468,7 +2468,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-2-din-gm-s10-16-ar-analogico-preta--4020/": {
-   "h": "31191dadd5f7",
+   "h": "84e0ec266341",
    "c": "6b850058a96b",
    "d": "2026-10-03"
   },
@@ -2538,7 +2538,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-chines-mitsubishi-pajero-sport-g3-2016-black-piano--6002/": {
-   "h": "15c72ea00bb6",
+   "h": "e599a08dd503",
    "c": "741f81c31f16",
    "d": "2026-10-03"
   },
@@ -2558,7 +2558,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-fiat-stilo-03-11-preta-md--4244md/": {
-   "h": "37d2bbdfac06",
+   "h": "aa6dcfe99379",
    "c": "e64f4f886913",
    "d": "2026-10-03"
   },
@@ -2570,11 +2570,6 @@
   "/produto/moldura-9-fiat-toro-g1-16-21-black-piano-uv-protection--4173/": {
    "h": "f9d67c510672",
    "c": "5d3cde111424",
-   "d": "2026-10-03"
-  },
-  "/produto/moldura-9-flutuante-gm-s10-16-ar-analogico-preta--5860/": {
-   "h": "25931f4752e4",
-   "c": "b704630407c0",
    "d": "2026-10-03"
   },
   "/produto/moldura-9-flutuante-novo-palio-attractive-12-17-grand-siena--5857/": {
@@ -3565,6 +3560,7 @@
   "4116": "2026-11-18",
   "4199": "2026-10-16",
   "5676": "2026-11-14",
+  "5860": "2026-12-22",
   "6209": "2026-12-14",
   "15200": "2026-10-15",
   "30140": "2026-12-01",
