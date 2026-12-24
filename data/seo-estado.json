@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 643,
+ "ativos": 644,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -68,9 +68,9 @@
    "d": "2026-12-16"
   },
   "/categoria/geral/": {
-   "h": "8f128b8c64e9",
-   "c": "cf11cb5367ef",
-   "d": "2026-12-16"
+   "h": "c0529ba413e7",
+   "c": "d817a7c78fc8",
+   "d": "2026-12-24"
   },
   "/categoria/interruptores/": {
    "h": "f27124b90244",
@@ -743,7 +743,7 @@
    "d": "2026-10-19"
   },
   "/produto/capa-protetora-de-silicone-para-chave-chevrolet-s10-e-cruze--ld-016/": {
-   "h": "eb7bb56bb775",
+   "h": "cd8625c0a2d1",
    "c": "2b3c7631ce43",
    "d": "2026-12-09"
   },
@@ -813,7 +813,7 @@
    "d": "2026-10-19"
   },
   "/produto/capa-protetora-de-tpu-para-chave-toyota-hilux-sw4-e-rav4--ld-015/": {
-   "h": "b03e5c7fc6ec",
+   "h": "74726d2e36d6",
    "c": "2b969971b49b",
    "d": "2026-12-09"
   },
@@ -1352,6 +1352,11 @@
    "c": "07cf76bfb13b",
    "d": "2026-10-03"
   },
+  "/produto/fdm-a-peugeot-boxer-05-14-fiat-todos-jumper-2005-2014-d-e--0202017d-e/": {
+   "h": "e58dc4db2801",
+   "c": "28671105b391",
+   "d": "2026-12-24"
+  },
   "/produto/fdm-led-universal-12-24v-16-leds-6000k-quadrado--0802033/": {
    "h": "085d5c5598b7",
    "c": "3dc370fb5565",
@@ -1608,7 +1613,7 @@
    "d": "2026-10-03"
   },
   "/produto/interruptor-de-vidro-eletrico-polo-18-2022-virtus-2018-2--1501066/": {
-   "h": "892bb1ee6026",
+   "h": "c6e2327ed363",
    "c": "0cdcf75a71fa",
    "d": "2026-12-01"
   },
@@ -1743,7 +1748,7 @@
    "d": "2026-10-03"
   },
   "/produto/kit-1-polo-branco-canbus-36-leds-30w-2500lm-com-cooler--1156-3014-36smwhite/": {
-   "h": "1af922fe5916",
+   "h": "10735be3a2e5",
    "c": "9dcc8c7d38b8",
    "d": "2026-12-09"
   },
@@ -3560,7 +3565,6 @@
   "000956": "2026-12-11",
   "001051": "2026-12-01",
   "001053": "2026-10-29",
-  "0202017d-e": "2026-12-02",
   "100-m4": "2026-12-22",
   "1023d3s-5": "2026-12-23",
   "1156-3014-36smambar": "2026-12-16",
