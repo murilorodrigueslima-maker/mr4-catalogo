@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 645,
+ "ativos": 648,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -13,9 +13,9 @@
    "d": "2026-12-10"
   },
   "/categoria/alto-falantes/": {
-   "h": "b37635921fc9",
-   "c": "431486768b27",
-   "d": "2026-12-22"
+   "h": "76b6c047a44b",
+   "c": "c2ffaa7a28d0",
+   "d": "2026-12-28"
   },
   "/categoria/antenas/": {
    "h": "0bb7e03e31b6",
@@ -98,24 +98,24 @@
    "d": "2026-11-12"
   },
   "/categoria/moldura/": {
-   "h": "1807e7551ed4",
-   "c": "dc51d2c658a0",
+   "h": "b8a2e71e3208",
+   "c": "95d1fb259da8",
    "d": "2026-12-28"
   },
   "/categoria/moldura/chevrolet/": {
-   "h": "c9769979e799",
-   "c": "22ccab40462d",
-   "d": "2026-12-22"
+   "h": "2228b9708247",
+   "c": "2e32f33f05d2",
+   "d": "2026-12-28"
   },
   "/categoria/moldura/fiat/": {
-   "h": "62b6f712534a",
-   "c": "591a02e3b2da",
+   "h": "13f2e4cc43a6",
+   "c": "8f8b59bedc12",
    "d": "2026-12-28"
   },
   "/categoria/moldura/honda/": {
-   "h": "2e671b77e626",
-   "c": "c8cb6188bdeb",
-   "d": "2026-12-15"
+   "h": "9e0282c91d4f",
+   "c": "a3800d93c8c9",
+   "d": "2026-12-28"
   },
   "/categoria/moldura/hyundai/": {
    "h": "beca69592bf5",
@@ -123,14 +123,14 @@
    "d": "2026-12-22"
   },
   "/categoria/moldura/toyota/": {
-   "h": "98feb81b476b",
-   "c": "cbe33f83835a",
-   "d": "2026-12-22"
+   "h": "f5b890ef6b41",
+   "c": "565e67017651",
+   "d": "2026-12-28"
   },
   "/categoria/moldura/volkswagen/": {
-   "h": "8834f8ccfcf1",
-   "c": "8319fb9f4565",
-   "d": "2026-12-22"
+   "h": "ab7467c92474",
+   "c": "237fe3f76a0e",
+   "d": "2026-12-28"
   },
   "/categoria/multimidia/": {
    "h": "cfcd15553ec1",
@@ -198,9 +198,9 @@
    "d": "2026-12-17"
   },
   "/marca/bomber/": {
-   "h": "10697a0ae815",
-   "c": "197b9faccf46",
-   "d": "2026-10-29"
+   "h": "b1d392f12382",
+   "c": "facb5012dc3f",
+   "d": "2026-12-28"
   },
   "/marca/exclusive/": {
    "h": "70aa3bab98eb",
@@ -273,8 +273,8 @@
    "d": "2026-10-30"
   },
   "/marca/permak/": {
-   "h": "bc02938846ff",
-   "c": "853df72e9f82",
+   "h": "f66a76eacd0c",
+   "c": "5b96471df7f1",
    "d": "2026-12-28"
   },
   "/marca/rayx/": {
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "bf80268e0467",
-   "c": "9f46cf81b9d3",
+   "h": "0e7f4ec3bdce",
+   "c": "0a18407758fc",
    "d": "2026-12-28"
   },
   "/privacidade/": {
@@ -348,22 +348,22 @@
    "d": "2026-10-03"
   },
   "/produto/4-bbr-top-60-wrms-4-ohms--1-16-286/": {
-   "h": "b59c814b5c71",
+   "h": "819c9a969a6b",
    "c": "8cc3bb0f5bee",
    "d": "2026-10-06"
   },
   "/produto/5-bbr-50-wrms-4-ohms-carcaca-plastica--1-16-287/": {
-   "h": "a3156a1a6f4d",
+   "h": "3eab0723f4b0",
    "c": "54d86875a44f",
    "d": "2026-10-29"
   },
   "/produto/5-bbr-montadora-55-w-rms-4-ohms-carcaca-plastica--1-17-144/": {
-   "h": "f1cd68628ccd",
-   "c": "b8623283964c",
-   "d": "2026-10-03"
+   "h": "0629be115b31",
+   "c": "d326b126b791",
+   "d": "2026-12-28"
   },
   "/produto/6-bbr-50-wrms-4-ohms-carcaca-plastica--1-16-288/": {
-   "h": "af0af8aa6a9c",
+   "h": "bd770ea70b9c",
    "c": "e6f5a2cb7b09",
    "d": "2026-10-06"
   },
@@ -2353,7 +2353,7 @@
    "d": "2026-10-03"
   },
   "/produto/mold-adaptadora-1din-p-9-universal--89-g18/": {
-   "h": "1a2d910c011f",
+   "h": "796063187b98",
    "c": "8a904e72651b",
    "d": "2026-10-05"
   },
@@ -2368,18 +2368,13 @@
    "d": "2026-11-17"
   },
   "/produto/mold-fiat-palio-siena-strada-2-ger-czb--89-j28c/": {
-   "h": "542e81f010fc",
+   "h": "522cd591eee9",
    "c": "e45dccf7e93a",
    "d": "2026-12-28"
   },
   "/produto/mold-gm-corsa-montana-vectra-2-din-pret--89-m1/": {
-   "h": "adfa9223cffc",
+   "h": "e74944a572f3",
    "c": "81b0d093bb35",
-   "d": "2026-12-10"
-  },
-  "/produto/mold-gm-onix-cobalt-2din-s-pintura--89-m4a/": {
-   "h": "11f963599147",
-   "c": "3923f5a719cf",
    "d": "2026-12-10"
   },
   "/produto/mold-gol-parati-saveiro-g4-2-din-preta--89-a6/": {
@@ -2398,7 +2393,7 @@
    "d": "2026-12-10"
   },
   "/produto/mold-toyota-hilux-sw4-2-din--89-z3/": {
-   "h": "cb43bc4c495c",
+   "h": "45fe37a73cec",
    "c": "4ee7af09543d",
    "d": "2026-10-05"
   },
@@ -2828,24 +2823,24 @@
    "d": "2026-10-09"
   },
   "/produto/multivias-5-bbr-55-watts-rms-4-ohms-carcaca-plastica--1-16-335/": {
-   "h": "de73911d5e45",
+   "h": "fc28bd770f48",
    "c": "af51754341d5",
    "d": "2026-10-06"
   },
   "/produto/multivias-5-bbx-65-watts-rms-4-ohms-carcaca-metalica--1-16-333/": {
-   "h": "ef973b1dee47",
+   "h": "311ccd00493e",
    "c": "68ad101ad81e",
    "d": "2026-10-03"
   },
   "/produto/multivias-6-bbr-55-watts-rms-4-ohms-carcaca-plastica--1-16-336/": {
-   "h": "4edb747e5191",
-   "c": "3d83e6846857",
-   "d": "2026-10-06"
+   "h": "ec562ac12a63",
+   "c": "64d7f4c53cbe",
+   "d": "2026-12-28"
   },
   "/produto/multivias-6-bbx-65-watts-rms-4-ohms-carcaca-metalica--1-16-334/": {
-   "h": "ae1a237b43d4",
-   "c": "46313bfe7c55",
-   "d": "2026-10-03"
+   "h": "962f9b253893",
+   "c": "d51e33d2e6ff",
+   "d": "2026-12-28"
   },
   "/produto/nano-led-h16-8-400-lumens--nanoh16/": {
    "h": "4b9c11746180",
@@ -3257,15 +3252,35 @@
    "c": "58f2fb71250a",
    "d": "2026-10-03"
   },
+  "/produto/subwoofer-8-bicho-papao-600-watts-rms-4-ohms--1-23-121/": {
+   "h": "c330b53ab0fa",
+   "c": "4a89e606e569",
+   "d": "2026-12-28"
+  },
   "/produto/subwoofer-8-upgrade-400-watts-rms-4-ohms--1-04-154/": {
    "h": "5e1e7845c63c",
    "c": "f751d39fedac",
    "d": "2026-10-06"
   },
+  "/produto/subwoofer-swbp-12-600-watts-rms-4-ohms--1-23-060/": {
+   "h": "60516e033695",
+   "c": "ba3644580661",
+   "d": "2026-12-28"
+  },
+  "/produto/sw-10-outdoor-lc-300-watts-rms-4-ohms--1-20-046/": {
+   "h": "7c77fa7f788d",
+   "c": "3e6e9f141d17",
+   "d": "2026-12-28"
+  },
   "/produto/sw-12-outdoor-500-watts-rms-4-ohms--1-20-011/": {
    "h": "7b0aefe11f5e",
    "c": "b0ebd3c824c8",
    "d": "2026-10-03"
+  },
+  "/produto/sw-12-outdoor-lc-300-watts-rms-4-ohms--1-20-048/": {
+   "h": "6f7a0f57e2a9",
+   "c": "b7d9fd0d891d",
+   "d": "2026-12-28"
   },
   "/produto/t10-24-smd-cambus-premium--mr-003/": {
    "h": "fb2e3c268533",
@@ -3483,12 +3498,12 @@
    "d": "2026-10-03"
   },
   "/produto/triaxial-5-bomber-beat-80-watts-rms-4-ohms--1-16-322/": {
-   "h": "95018dcebd89",
+   "h": "79b0439196ae",
    "c": "7ec777a279bc",
    "d": "2026-10-03"
   },
   "/produto/triaxial-6-bomber-beat-80-watts-rms-4-ohms--1-16-323/": {
-   "h": "9955deeb8021",
+   "h": "f1f594d06768",
    "c": "4708717bca06",
    "d": "2026-10-03"
   },
@@ -3498,7 +3513,7 @@
    "d": "2026-10-05"
   },
   "/produto/tweeter-bl-10--1-49-011/": {
-   "h": "68d750c15451",
+   "h": "ab4b3addf3bf",
    "c": "7b9aab060585",
    "d": "2026-10-03"
   },
@@ -3589,6 +3604,7 @@
   "89-j1": "2026-12-21",
   "89-j18": "2026-12-21",
   "89-j3b": "2026-12-28",
+  "89-m4a": "2026-12-28",
   "af10000123": "2026-10-26",
   "af10000249": "2026-12-22",
   "blackbox-pro": "2026-10-30",
