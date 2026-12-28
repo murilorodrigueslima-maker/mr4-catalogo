@@ -98,9 +98,9 @@
    "d": "2026-11-12"
   },
   "/categoria/moldura/": {
-   "h": "3b7055a812e0",
-   "c": "31b4044fcd94",
-   "d": "2026-12-22"
+   "h": "1807e7551ed4",
+   "c": "dc51d2c658a0",
+   "d": "2026-12-28"
   },
   "/categoria/moldura/chevrolet/": {
    "h": "c9769979e799",
@@ -108,9 +108,9 @@
    "d": "2026-12-22"
   },
   "/categoria/moldura/fiat/": {
-   "h": "2c01d05bd26d",
-   "c": "dcf64aaa4abf",
-   "d": "2026-12-22"
+   "h": "62b6f712534a",
+   "c": "591a02e3b2da",
+   "d": "2026-12-28"
   },
   "/categoria/moldura/honda/": {
    "h": "2e671b77e626",
@@ -273,9 +273,9 @@
    "d": "2026-10-30"
   },
   "/marca/permak/": {
-   "h": "0e741032d37a",
-   "c": "82c8f17d23a0",
-   "d": "2026-12-22"
+   "h": "bc02938846ff",
+   "c": "853df72e9f82",
+   "d": "2026-12-28"
   },
   "/marca/rayx/": {
    "h": "4867cd2ef116",
@@ -2347,13 +2347,8 @@
    "c": "cd729f06637e",
    "d": "2026-10-03"
   },
-  "/produto/mold-7-palio-attractive-12-17-blk-piano--89-j3b/": {
-   "h": "78528940d42b",
-   "c": "2b28c76ee344",
-   "d": "2026-12-10"
-  },
   "/produto/mold-adaptadora-1din-p-9-universal--89-g18/": {
-   "h": "86ecd872a535",
+   "h": "1a2d910c011f",
    "c": "8a904e72651b",
    "d": "2026-10-05"
   },
@@ -2363,9 +2358,14 @@
    "d": "2026-12-15"
   },
   "/produto/mold-duster-sand-logan-oroch-kwid-2din--89-e4/": {
-   "h": "69116589f227",
+   "h": "bfa035d91c9f",
    "c": "1f050cb35947",
    "d": "2026-11-17"
+  },
+  "/produto/mold-fiat-palio-siena-strada-2-ger-czb--89-j28c/": {
+   "h": "542e81f010fc",
+   "c": "e45dccf7e93a",
+   "d": "2026-12-28"
   },
   "/produto/mold-gm-corsa-montana-vectra-2-din-pret--89-m1/": {
    "h": "adfa9223cffc",
@@ -2378,7 +2378,7 @@
    "d": "2026-12-10"
   },
   "/produto/mold-gol-parati-saveiro-g4-2-din-preta--89-a6/": {
-   "h": "56b6c1957d96",
+   "h": "2bc56065c096",
    "c": "4f28f407d793",
    "d": "2026-10-03"
   },
@@ -2608,7 +2608,7 @@
    "d": "2026-10-03"
   },
   "/produto/moldura-9-polegadas-compativel-com-ford-ranger-simples-xl--md09-0052-v1/": {
-   "h": "158054cac04e",
+   "h": "7e92b153712b",
    "c": "0232004c3474",
    "d": "2026-10-03"
   },
@@ -3583,7 +3583,7 @@
   "89-a8": "2026-12-22",
   "89-j1": "2026-12-21",
   "89-j18": "2026-12-21",
-  "89-j28c": "2026-12-21",
+  "89-j3b": "2026-12-28",
   "af10000123": "2026-10-26",
   "af10000249": "2026-12-22",
   "blackbox-pro": "2026-10-30",
