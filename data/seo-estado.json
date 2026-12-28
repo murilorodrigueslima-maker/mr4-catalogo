@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 645,
+ "ativos": 644,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -43,9 +43,9 @@
    "d": "2026-12-01"
   },
   "/categoria/chave/": {
-   "h": "84c219505b71",
-   "c": "8a02ab4bdd96",
-   "d": "2026-12-22"
+   "h": "3cd2b4f466fb",
+   "c": "633256ef4089",
+   "d": "2026-12-28"
   },
   "/categoria/chicotes/": {
    "h": "9406343e719d",
@@ -223,9 +223,9 @@
    "d": "2026-12-15"
   },
   "/marca/fks/": {
-   "h": "fded21f9082f",
-   "c": "ea9dfc9d1bc4",
-   "d": "2026-12-10"
+   "h": "752581046758",
+   "c": "5a9e6eb7113a",
+   "d": "2026-12-28"
   },
   "/marca/hurricane/": {
    "h": "f52ceca9798d",
@@ -308,9 +308,9 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "a02b1bcb00c9",
-   "c": "c0ebd0e6677a",
-   "d": "2026-12-24"
+   "h": "bf80268e0467",
+   "c": "9f46cf81b9d3",
+   "d": "2026-12-28"
   },
   "/privacidade/": {
    "h": "a0a809fd1a4d",
@@ -758,7 +758,7 @@
    "d": "2026-12-09"
   },
   "/produto/capa-protetora-de-tpu-para-chave-byd-seal-dolphin-e-song--ld-001/": {
-   "h": "d86821b3ea9e",
+   "h": "4aa5ed2cfadd",
    "c": "860154bba6e9",
    "d": "2026-10-19"
   },
@@ -788,7 +788,7 @@
    "d": "2026-10-19"
   },
   "/produto/capa-protetora-de-tpu-para-chave-gwm-haval-h6-2026-em--ld-004/": {
-   "h": "1cb0c3aa5cb3",
+   "h": "55329ab76e48",
    "c": "7171fe3d7e30",
    "d": "2026-10-19"
   },
@@ -808,7 +808,7 @@
    "d": "2026-10-19"
   },
   "/produto/capa-protetora-de-tpu-para-chave-presenca-jeep-compass--ld-008/": {
-   "h": "f4603c9459a4",
+   "h": "011b1f8c92cd",
    "c": "605f6b1592f3",
    "d": "2026-10-19"
   },
@@ -828,7 +828,7 @@
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-chevrolet-gm-fks-cr710--30808135/": {
-   "h": "dccaf9384296",
+   "h": "340bc6c358b7",
    "c": "9df43da7ccc9",
    "d": "2026-10-03"
   },
@@ -963,7 +963,7 @@
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-universal-3bt--rpx027/": {
-   "h": "945c2be375b4",
+   "h": "b8c6b3169351",
    "c": "df213a49334a",
    "d": "2026-10-03"
   },
@@ -1152,18 +1152,13 @@
    "c": "e83a9127e5cf",
    "d": "2026-10-03"
   },
-  "/produto/controle-remoto-cr962-controle-remoto-vw-c-962--30808021/": {
-   "h": "50c4278c2efa",
-   "c": "91c69e4a3ee7",
-   "d": "2026-10-03"
-  },
   "/produto/controle-toyota-corolla-antigo-2bt-p--rpx022/": {
    "h": "803029ddb4b8",
    "c": "81b98d8e9589",
    "d": "2026-10-03"
   },
   "/produto/cr-750-canivete-toyota-c-750--30808133/": {
-   "h": "14741d91a725",
+   "h": "881eda0be2a7",
    "c": "2c2befda5008",
    "d": "2026-10-03"
   },
@@ -3564,6 +3559,7 @@
   "1511003": "2026-11-18",
   "30800437": "2026-12-10",
   "30800446": "2026-12-03",
+  "30808021": "2026-12-28",
   "30808030": "2026-11-28",
   "000634": "2026-12-18",
   "000707": "2026-12-17",
