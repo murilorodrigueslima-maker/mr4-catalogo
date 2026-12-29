@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 651,
+ "ativos": 650,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -43,9 +43,9 @@
    "d": "2026-12-01"
   },
   "/categoria/chave/": {
-   "h": "3cd2b4f466fb",
-   "c": "633256ef4089",
-   "d": "2026-12-28"
+   "h": "b8ceed392adf",
+   "c": "9b66629eb45f",
+   "d": "2026-12-29"
   },
   "/categoria/chicotes/": {
    "h": "9406343e719d",
@@ -283,9 +283,9 @@
    "d": "2026-10-03"
   },
   "/marca/rpx/": {
-   "h": "96f04abc8595",
-   "c": "14f03223233f",
-   "d": "2026-12-22"
+   "h": "d01e77a62c7a",
+   "c": "67935753e2e3",
+   "d": "2026-12-29"
   },
   "/marca/tarponn/": {
    "h": "a3eda3dbd14f",
@@ -308,9 +308,9 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "0e7f4ec3bdce",
-   "c": "0a18407758fc",
-   "d": "2026-12-28"
+   "h": "3dec43eb42e0",
+   "c": "af6dd7289359",
+   "d": "2026-12-29"
   },
   "/privacidade/": {
    "h": "a0a809fd1a4d",
@@ -933,17 +933,17 @@
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-oca-vw-g5-3bt--rpx015/": {
-   "h": "21aa6ea59370",
+   "h": "db3ce168e4f8",
    "c": "cf3a6446ed6f",
    "d": "2026-12-22"
   },
   "/produto/chave-canivete-oca-vw-g6-2bt--rpx018/": {
-   "h": "419229e9bae7",
+   "h": "3936f21097d0",
    "c": "facd3c2ef126",
    "d": "2026-10-03"
   },
   "/produto/chave-canivete-oca-vw-g6-3bt--rpx017/": {
-   "h": "b20c259db959",
+   "h": "8b67ffd7aa1c",
    "c": "e59f8708db46",
    "d": "2026-10-03"
   },
@@ -987,13 +987,8 @@
    "c": "a622590f9f55",
    "d": "2026-10-03"
   },
-  "/produto/chave-canivete-vw-modelo-bmw-3bt-positron-flex--rpx043/": {
-   "h": "8b065446aba7",
-   "c": "0f8c4239e419",
-   "d": "2026-10-03"
-  },
   "/produto/chave-canivete-vw-modelo-bmw-3bt-universal--rpx044/": {
-   "h": "44dc3cb8df0c",
+   "h": "91064471b0a1",
    "c": "17a0139bcec2",
    "d": "2026-10-03"
   },
@@ -3646,6 +3641,7 @@
   "p17h27": "2026-11-23",
   "p17hb3": "2026-12-03",
   "rpx012": "2026-12-19",
+  "rpx043": "2026-12-29",
   "tp-2005": "2026-12-16",
   "tp-2018": "2026-12-09",
   "tp-6168": "2026-11-30"
