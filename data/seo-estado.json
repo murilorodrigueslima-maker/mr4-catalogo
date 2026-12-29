@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "ativos": 650,
+ "ativos": 653,
  "lastmod": {
   "/": {
    "h": "56e6f564db1b",
@@ -68,9 +68,9 @@
    "d": "2026-12-16"
   },
   "/categoria/geral/": {
-   "h": "c0529ba413e7",
-   "c": "d817a7c78fc8",
-   "d": "2026-12-28"
+   "h": "ade9688b48e6",
+   "c": "3be29c7a63e2",
+   "d": "2026-12-29"
   },
   "/categoria/interruptores/": {
    "h": "f27124b90244",
@@ -78,8 +78,8 @@
    "d": "2026-12-01"
   },
   "/categoria/lampada-de-led/": {
-   "h": "4197894d2a20",
-   "c": "59b264a45f8b",
+   "h": "20c591cd2f83",
+   "c": "eaa3a3362be8",
    "d": "2026-12-29"
   },
   "/categoria/lampadas-halogenas/": {
@@ -258,9 +258,9 @@
    "d": "2026-12-24"
   },
   "/marca/ldcar/": {
-   "h": "df549e5bfb0a",
-   "c": "ff2bab3b6691",
-   "d": "2026-12-17"
+   "h": "b22c0a253f14",
+   "c": "fee6d8c085dd",
+   "d": "2026-12-29"
   },
   "/marca/look-out/": {
    "h": "02d9267d1f7e",
@@ -308,8 +308,8 @@
    "d": "2026-10-03"
   },
   "/marcas/": {
-   "h": "3dec43eb42e0",
-   "c": "af6dd7289359",
+   "h": "0516534b453b",
+   "c": "b6832918a0fe",
    "d": "2026-12-29"
   },
   "/privacidade/": {
@@ -743,12 +743,12 @@
    "d": "2026-10-19"
   },
   "/produto/capa-protetora-de-silicone-para-chave-chevrolet-s10-e-cruze--ld-016/": {
-   "h": "cd8625c0a2d1",
+   "h": "38387202ee10",
    "c": "2b3c7631ce43",
    "d": "2026-12-09"
   },
   "/produto/capa-protetora-de-silicone-para-chave-gm-presenca-2-botoes--ld-017/": {
-   "h": "ad34d8dea381",
+   "h": "1398b49a15d9",
    "c": "3b757374aff3",
    "d": "2026-12-09"
   },
@@ -813,7 +813,7 @@
    "d": "2026-10-19"
   },
   "/produto/capa-protetora-de-tpu-para-chave-toyota-hilux-sw4-e-rav4--ld-015/": {
-   "h": "74726d2e36d6",
+   "h": "11d8bc640e2e",
    "c": "2b969971b49b",
    "d": "2026-12-09"
   },
@@ -1158,7 +1158,7 @@
    "d": "2026-10-03"
   },
   "/produto/d1-ldcar-30-000-lumens--ld1/": {
-   "h": "897377d0870f",
+   "h": "f870ea571baa",
    "c": "c1fa77857709",
    "d": "2026-10-20"
   },
@@ -1306,6 +1306,16 @@
    "h": "107dd4023a3f",
    "c": "aaa3098bcf38",
    "d": "2026-10-03"
+  },
+  "/produto/farol-multifuncao-cyber-4-leds-16-funcoes-strobe-bivolt--tp-6018/": {
+   "h": "0f087ac4c5f5",
+   "c": "047571942ef9",
+   "d": "2026-12-29"
+  },
+  "/produto/farol-multifuncao-cyber-4-leds-16-funcoes-strobe-bivolt-azul--tp-6024/": {
+   "h": "a626a669da3e",
+   "c": "95e1280b3ffa",
+   "d": "2026-12-29"
   },
   "/produto/farol-projetor-led-auxiliar-toyota--ldcar012/": {
    "h": "d4adbb38f64b",
@@ -1763,7 +1773,7 @@
    "d": "2026-10-03"
   },
   "/produto/kit-1-polo-branco-canbus-36-leds-30w-2500lm-com-cooler--1156-3014-36smwhite/": {
-   "h": "10735be3a2e5",
+   "h": "6e6d9f18b80f",
    "c": "9dcc8c7d38b8",
    "d": "2026-12-09"
   },
@@ -1853,7 +1863,7 @@
    "d": "2026-10-05"
   },
   "/produto/kit-led-full-mini-y3-2-lamp-12v-22000lm-6500k-h27--sc-y3mini-h27-sc/": {
-   "h": "dfacaf303895",
+   "h": "ba870218d5ea",
    "c": "3d42013292f7",
    "d": "2026-10-05"
   },
@@ -1868,17 +1878,17 @@
    "d": "2026-10-05"
   },
   "/produto/kit-led-full-mini-y3-2-lamp-12v-22000lm-6500k-h7--sc-y3mini-h7-sc/": {
-   "h": "0c2bea4613cf",
+   "h": "4bcebef9787a",
    "c": "5098962aef29",
    "d": "2026-10-05"
   },
   "/produto/kit-led-full-mini-y3-2-lamp-12v-22000lm-6500k-h8-h11-h16--sc-y3mini-h11-sc/": {
-   "h": "ff4cce70d6cb",
+   "h": "7643a03bbbee",
    "c": "fbf7fea85807",
    "d": "2026-10-05"
   },
   "/produto/kit-led-full-mini-y3-2-lamp-12v-22000lm-6500k-hb3--sc-y3mini-hb3-sc/": {
-   "h": "02421e183049",
+   "h": "6b80bcc3fb1c",
    "c": "f8b8ec83f3cb",
    "d": "2026-10-05"
   },
@@ -2248,7 +2258,7 @@
    "d": "2026-12-15"
   },
   "/produto/led-l1b-para-farol-milha-toyota--mr-108/": {
-   "h": "7d3043d7ed95",
+   "h": "d1b6f3aa536e",
    "c": "7a180fbfa932",
    "d": "2026-10-29"
   },
@@ -2851,6 +2861,11 @@
    "h": "962f9b253893",
    "c": "d51e33d2e6ff",
    "d": "2026-12-28"
+  },
+  "/produto/nano-led-h11-8-400-lumens--nanoh11/": {
+   "h": "125f779d6536",
+   "c": "8ad28f6769a2",
+   "d": "2026-12-29"
   },
   "/produto/nano-led-h16-8-400-lumens--nanoh16/": {
    "h": "4b9c11746180",
